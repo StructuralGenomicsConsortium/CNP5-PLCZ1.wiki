@@ -1,0 +1,12 @@
+Human phospholipase C zeta 1 (Uniprot [Q86YW0](https://www.uniprot.org/uniprot/Q86YW0)) is a critical sperm oocyte-activator factor (SOAF). It causes [Ca2+]i release and long-lasting [Ca2+]i oscillations in the oocyte after sperm-egg fusion, which leads to oocyte stimulation and
+activation. Cytosolic [Ca2+]i oscillations are a pre-requisite for embryo development.
+
+There is genetic/disease linkage: 1) Novel compound heterozygous mutations in the PLCz1 gene in a male
+patient of family with total fertilization failure; 2) A second homozygous mutation in the same gene in a male patient of
+family 2 with partial fertilization failure
+
+Key References:
+- Cell and Bioscience 2021, 11(1), 1-15 [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
+- Frontiers in Cell and Dev. Bio. 2020, 8, 1-9
+- Mol. Gen and Genomic Med. 2020, 8(10), 1-10
+- Biochem. J. 2017, 474(21), 3659-3673
