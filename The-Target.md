@@ -10,3 +10,12 @@ Key References:
 - Frontiers in Cell and Dev. Bio. 2020, 8:28 [doi: 10.3389/fcell.2020.00028](https://www.frontiersin.org/articles/10.3389/fcell.2020.00028/full)
 - Mol Genet Genomic Med. 2020 8(10): e1470 [doi: 10.1002/mgg3.1470](https://dx.doi.org/10.1002%2Fmgg3.1470)
 - Biochem. J. 2017, 474(21), 3659-3673 [doi: 10.1042/BCJ20160521](https://doi.org/10.1042/bcj20160521)
+
+### Protein/Assay
+
+Total protein containing the overexpressed PLZC1 prepared from the HEK293T cells 40 hr after transfection of wild-type and mutant PLCZ1 expression plasmids using the extraction solution.
+
+
+
+_(where is this image from?)_
+
