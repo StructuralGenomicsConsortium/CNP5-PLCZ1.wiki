@@ -7,6 +7,6 @@ family 2 with partial fertilization failure
 
 Key References:
 - Cell and Bioscience 2021, 11(1), 1-15 [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
-- Frontiers in Cell and Dev. Bio. 2020, 8, 1-9
+- Frontiers in Cell and Dev. Bio. 2020, 8:28 [doi: 10.3389/fcell.2020.00028](https://www.frontiersin.org/articles/10.3389/fcell.2020.00028/full)
 - Mol. Gen and Genomic Med. 2020, 8(10), 1-10
 - Biochem. J. 2017, 474(21), 3659-3673
