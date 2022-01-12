@@ -13,7 +13,7 @@ Key References:
 
 ### Protein/Assay
 
-Total protein containing the overexpressed PLZC1 prepared from the HEK293T cells 40 hr after transfection of wild-type and mutant PLCZ1 expression plasmids using the extraction solution.
+Total protein containing the overexpressed PLCZ1 prepared from the HEK293T cells 40 hr after transfection of wild-type and mutant PLCZ1 expression plasmids using the extraction solution.
 
 <a href="url"><img src="https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/blob/main/Wiki/Wiki%20Pix/Assay%20Protein%20Screenshot%20for%20Wiki.png?raw=true" align="centre" height="190" ></a>
 
