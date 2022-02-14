@@ -19,3 +19,4 @@ Total protein containing the overexpressed PLCZ1 prepared from the HEK293T cells
 
 _(where is this image from?)_
 
+February 2022 Protein Expression Update from Levon Halabelian (University of Toronto) has been [uploaded to the filestore](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/blob/main/FIle%20Diary/2022/Feb%202022%20Levon%20Protein%20Expression%20Update/PATL2_ABHD2_PLC-zeta_FIGLA_TestX_v2.pdf).
