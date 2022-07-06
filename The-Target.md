@@ -19,7 +19,7 @@ Of particular interest is the Heindryckx et al paper, Fertilizaiton failure afte
 
 2 https://academic.oup.com/humrep/article/26/12/3372/2914795
 
-3 https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub
+3 https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub (They purified with a NusA tag for improved expression and solubility.)
 
 
 Additionally, the structure and function paper (Nomilos et al) seems to be a good one as well.
