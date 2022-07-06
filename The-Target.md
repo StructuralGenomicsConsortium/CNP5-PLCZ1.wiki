@@ -10,6 +10,7 @@ Key References:
 - Frontiers in Cell and Dev. Bio. 2020, 8:28 [doi: 10.3389/fcell.2020.00028](https://www.frontiersin.org/articles/10.3389/fcell.2020.00028/full)
 - Mol Genet Genomic Med. 2020 8(10): e1470 [doi: 10.1002/mgg3.1470](https://dx.doi.org/10.1002%2Fmgg3.1470)
 - Biochem. J. 2017, 474(21), 3659-3673 [doi: 10.1042/BCJ20160521](https://doi.org/10.1042/bcj20160521)
+- Calcium Oscillations, Oocyte Activation, and Phospholipase C zeta, M.S. Islam (ed.), Calcium Signaling, Advances in Experimental Medicine and Biology 740, Chapter 50, p1095. DOI 10.1007/978-94-007-2888-2_50.
 
 Most recently there is a [whole issue of Reproduction devoted to PLCz1](https://rep.bioscientifica.com/view/journals/rep/164/1/rep.164.issue-1.xml).
 
