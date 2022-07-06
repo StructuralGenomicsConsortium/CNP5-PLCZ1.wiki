@@ -11,6 +11,21 @@ Key References:
 - Mol Genet Genomic Med. 2020 8(10): e1470 [doi: 10.1002/mgg3.1470](https://dx.doi.org/10.1002%2Fmgg3.1470)
 - Biochem. J. 2017, 474(21), 3659-3673 [doi: 10.1042/BCJ20160521](https://doi.org/10.1042/bcj20160521)
 
+Most recently there is a [whole issue of Reproduction devoted to PLCz1](https://rep.bioscientifica.com/view/journals/rep/164/1/rep.164.issue-1.xml).
+
+Of particular interest is the Heindryckx et al paper, Fertilizaiton failure after human ICSI and the clinical potential of PLCZ1 and in particular, in the last paragraph of F46 on the left column, there is the comment of three different groups who have reported production of rhPLCZ1 and mutations, which could be helpful to the SGC team:
+
+1)      https://academic.oup.com/humrep/article/26/12/3372/2914795
+
+2)      https://academic.oup.com/humrep/article/26/12/3372/2914795
+
+3)      https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub
+
+
+Additionally, the structure and function paper (Nomilos et al) seems to be a good one as well.
+
+ 
+
 ### Protein/Assay
 
 Total protein containing the overexpressed PLCZ1 prepared from the HEK293T cells 40 hr after transfection of wild-type and mutant PLCZ1 expression plasmids using the extraction solution.
@@ -32,6 +47,10 @@ PLCz_FL_BV_CFLAG
 PLCz_FL_BV_BM
 
 These constructs now entered the test expression pipeline and once successful, we will proceed with the large-scale expression and purification of the best expressing construct.
+
+### Which Species?
+
+There was a discussion in 2022 between the team and the BMGF about which animal model would be suitable for PLCz1 drug screening and if it would be worth checking if the rodent form can be expressed and purified. If the homology is significantly different, this may not help us in the long run. This brings into play bigger picture the discussion around translational aspects of rodent vs. human fertility, which is a longer discussion.  Ultimately, the rodent form may be a good first pass but ultimately, we will need the human form as well.  
 
 
 ### Related Proteins/Assays
