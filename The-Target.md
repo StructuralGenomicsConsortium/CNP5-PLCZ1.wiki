@@ -15,11 +15,11 @@ Most recently there is a [whole issue of Reproduction devoted to PLCz1](https://
 
 Of particular interest is the Heindryckx et al paper, Fertilizaiton failure after human ICSI and the clinical potential of PLCZ1 and in particular, in the last paragraph of F46 on the left column, there is the comment of three different groups who have reported production of rhPLCZ1 and mutations, which could be helpful to the SGC team:
 
-1)      https://academic.oup.com/humrep/article/26/12/3372/2914795
+1 https://academic.oup.com/humrep/article/26/12/3372/2914795
 
-2)      https://academic.oup.com/humrep/article/26/12/3372/2914795
+2 https://academic.oup.com/humrep/article/26/12/3372/2914795
 
-3)      https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub
+3 https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub
 
 
 Additionally, the structure and function paper (Nomilos et al) seems to be a good one as well.
