@@ -39,12 +39,12 @@ _(where is this image from?)_
 **March 2022 update** from Levon: 
 As the PLCz expression was very low in the testx results, we cloned a series of additional constructs for it (shown below) using a variety of tags to help improve its solubility:
 
-PLCz_FL_BV_GST
-PLCz_FL_BV_SUMO
-PLCz_FL_BV_NFLAG
-PLCz_FL_BV_CHIS
-PLCz_FL_BV_CFLAG
-PLCz_FL_BV_BM
+PLCz_FL_BV_GST  
+PLCz_FL_BV_SUMO  
+PLCz_FL_BV_NFLAG  
+PLCz_FL_BV_CHIS  
+PLCz_FL_BV_CFLAG  
+PLCz_FL_BV_BM  
 
 These constructs now entered the test expression pipeline and once successful, we will proceed with the large-scale expression and purification of the best expressing construct.
 
