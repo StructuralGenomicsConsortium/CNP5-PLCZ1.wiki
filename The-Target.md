@@ -1,29 +1,37 @@
-Human phospholipase C zeta 1 (Uniprot [Q86YW0](https://www.uniprot.org/uniprot/Q86YW0)) is a critical sperm oocyte-activator factor (SOAF). It causes [Ca2+]i release and long-lasting [Ca2+]i oscillations in the oocyte after sperm-egg fusion, which leads to oocyte stimulation and
-activation. Cytosolic [Ca2+]i oscillations are a pre-requisite for embryo development.
+Human phospholipase C zeta 1 (Uniprot [Q86YW0](https://www.uniprot.org/uniprot/Q86YW0)) is a critical sperm oocyte-activator factor (SOAF). It catalyses the hydrolysis of phosphatidylinositol 4,5-biphosphate (PIP2) into inositol-1,4,5-triphosphate (IP3) and diacylglycerol (DAG). Once released, IP3 is then able to bind to its receptors (IP3R) located in specialised compartments of the endoplasmic reticulum (ER) membrane and release intracellular calcium (Ca2+) from the ER. These Ca2+ oscillations are vital for successful fertilisation. 
+
+![PIP2 hydrolysis2](https://user-images.githubusercontent.com/112560282/190642350-52a3a51a-6b9a-4c09-b814-a6570c754e3d.png)
+
+
+![PLCz1 for Ca2+ oscillations](https://user-images.githubusercontent.com/112560282/190640861-96c3f247-91d7-4187-a50b-0f8405e7932a.png)
+
+Absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure. PLCζ1 RNA and recombinant PLCζ1 directly injected into the oocyte cytoplasm were seen to induce Ca2+ oscillations similar to those observed during fertilization.
 
 There is genetic/disease linkage: 1) Novel compound heterozygous mutations in the PLCz1 gene in a male
 patient of family with total fertilization failure; 2) A second homozygous mutation in the same gene in a male patient of
-family 2 with partial fertilization failure
+family 2 with partial fertilization failure.
+
+The structure of PLCζ1 consists of four EF-hand domains, X and Y catalytic domains separated by a linker, and a C2 domain. The EF-hands are involved in Ca2+ binding, the X and Y catalytic domains are responsible for the hydrolysis of PIP2¬, and the C2 domain is thought to anchor the protein to intracellular vesicles.
+
+![Structure of PLCz1](https://user-images.githubusercontent.com/112560282/190644910-2634749f-dcec-4b6d-9f76-0d23aab8e5ce.png)
 
 Key References:
-- Cell and Bioscience 2021, 11:4 [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
-- Frontiers in Cell and Dev. Bio. 2020, 8:28 [doi: 10.3389/fcell.2020.00028](https://www.frontiersin.org/articles/10.3389/fcell.2020.00028/full)
+- Cell and Bioscience 2021, 11(4) [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
+- Frontiers in Cell and Dev. Bio. 2020, 8(28) [doi: 10.3389/fcell.2020.00028](https://www.frontiersin.org/articles/10.3389/fcell.2020.00028/full)
 - Mol Genet Genomic Med. 2020 8(10): e1470 [doi: 10.1002/mgg3.1470](https://dx.doi.org/10.1002%2Fmgg3.1470)
 - Biochem. J. 2017, 474(21), 3659-3673 [doi: 10.1042/BCJ20160521](https://doi.org/10.1042/bcj20160521)
+- Reproduction, 2022, 164(1), F1-F8 [doi: 10.1530/REP-21-0477](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0477.xml)
 - Calcium Oscillations, Oocyte Activation, and Phospholipase C zeta, M.S. Islam (ed.), Calcium Signaling, Advances in Experimental Medicine and Biology 740, Chapter 50, p1095. DOI 10.1007/978-94-007-2888-2_50.
 
-Most recently there is a [whole issue of Reproduction devoted to PLCz1](https://rep.bioscientifica.com/view/journals/rep/164/1/rep.164.issue-1.xml).
+There is a [whole issue of Reproduction devoted to PLCz1](https://rep.bioscientifica.com/view/journals/rep/164/1/rep.164.issue-1.xml).
 
-Of particular interest is the Heindryckx et al paper, Fertilizaiton failure after human ICSI and the clinical potential of PLCZ1 and in particular, in the last paragraph of F46 on the left column, there is the comment of three different groups who have reported production of rhPLCZ1 and mutations, which could be helpful to the SGC team:
+Of particular interest is the [Heindryckx et al paper](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml), in the last paragraph of F46 on the left column, there is the comment of three different groups who have reported production of rhPLCZ1 and mutations, which could be helpful to the SGC team:
 
 1 https://academic.oup.com/humrep/article/26/12/3372/2914795
 
 2 https://academic.oup.com/humrep/article/26/12/3372/2914795
 
 3 https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub (They purified with a NusA tag for improved expression and solubility.)
-
-
-Additionally, the structure and function paper (Nomilos et al) seems to be a good one as well.
 
  
 
