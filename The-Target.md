@@ -11,7 +11,7 @@ There is genetic/disease linkage: 1) Novel compound heterozygous mutations in th
 patient of family with total fertilization failure; 2) A second homozygous mutation in the same gene in a male patient of
 family 2 with partial fertilization failure.
 
-The structure of PLCζ1 consists of four EF-hand domains, X and Y catalytic domains separated by a linker, and a C2 domain. The EF-hands are involved in Ca2+ binding, the X and Y catalytic domains are responsible for the hydrolysis of PIP2¬, and the C2 domain is thought to anchor the protein to intracellular vesicles.
+The structure of PLCζ1 consists of four EF-hand domains, X and Y catalytic domains separated by a linker, and a C2 domain. The EF-hands are involved in Ca2+ binding, the X and Y catalytic domains are responsible for the hydrolysis of PIP2, and the C2 domain is thought to anchor the protein to intracellular vesicles.
 
 ![Structure of PLCz1](https://user-images.githubusercontent.com/112560282/190644910-2634749f-dcec-4b6d-9f76-0d23aab8e5ce.png)
 
