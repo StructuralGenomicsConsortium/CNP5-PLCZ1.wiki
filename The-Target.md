@@ -23,13 +23,14 @@ The participation of PLCζ1 in a standard biochemical pathway [PI signalling pat
 - Development, 2002, 129(15), 3533–3544 [doi:10.1242/dev.129.15.3533](https://journals.biologists.com/dev/article/129/15/3533/41784/PLC-a-sperm-specific-trigger-of-Ca2-oscillations)
 - J. Biol. Chem. 2015, 290(49), 29519–29530 [doi:10.1074/jbc.M115.658443](https://www.jbc.org/article/S0021-9258(20)39564-8/fulltext)
 
-There is a [whole issue of Reproduction devoted to PLCζ1](https://rep.bioscientifica.com/view/journals/rep/164/1/rep.164.issue-1.xml).
+There is a [whole issue of Reproduction] devoted to PLCζ1(https://rep.bioscientifica.com/view/journals/rep/164/1/rep.164.issue-1.xml).
 
 Of particular interest is the [Heindryckx et al paper](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml), in the last paragraph of F46 on the left column, there is the comment of three different groups who have reported production of rhPLCζ1 and mutations, which could be helpful to the SGC team:
 
-1 https://academic.oup.com/humrep/article/26/12/3372/2914795
-2 https://academic.oup.com/humrep/article/26/12/3372/2914795
-3 https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub (They purified with a NusA tag for improved expression and solubility.)
+https://academic.oup.com/humrep/article/26/12/3372/2914795
+https://academic.oup.com/humrep/article/26/12/3372/2914795
+https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub (They purified with a NusA tag for improved expression and solubility.)
+
 
  
 ### Evidence PLCζ1 is essential
@@ -57,6 +58,7 @@ The presence of an alternative SOAF has never been proven and, especially in hum
 - Sci. Rep. 2018, 8, 1315 [doi:10.1038/s41598-018-19497-6](https://www.nature.com/articles/s41598-018-19497-6)
 
 
+
 ### Comparison to other PLCs
 
 * PLCζ1 is the smallest known mammalian PLC isoform and has a unique potency for stimulating Ca2+ oscillations in oocytes (100x more sensitive than PLCδ1).
@@ -69,6 +71,7 @@ The presence of an alternative SOAF has never been proven and, especially in hum
 
 - Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
 - Reproduction, 2022, 164(1), F1-F8 [doi: 10.1530/REP-21-0477](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0477.xml)
+
 
 
 ### Protein/Assay
@@ -93,9 +96,12 @@ PLCz_FL_BV_BM
 
 These constructs now entered the test expression pipeline and once successful, we will proceed with the large-scale expression and purification of the best expressing construct.
 
+
+
 ### Which Species?
 
 There was a discussion in 2022 between the team and the BMGF about which animal model would be suitable for PLCz1 drug screening and if it would be worth checking if the rodent form can be expressed and purified. If the homology is significantly different, this may not help us in the long run. This brings into play bigger picture the discussion around translational aspects of rodent vs. human fertility, which is a longer discussion.  Ultimately, the rodent form may be a good first pass but ultimately, we will need the human form as well.  
+
 
 
 ### Related Proteins/Assays
