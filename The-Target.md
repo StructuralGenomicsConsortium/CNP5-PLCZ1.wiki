@@ -5,35 +5,71 @@ Human phospholipase C zeta 1 (Uniprot [Q86YW0](https://www.uniprot.org/uniprot/Q
 
 ![PLCz1 for Ca2+ oscillations](https://user-images.githubusercontent.com/112560282/190640861-96c3f247-91d7-4187-a50b-0f8405e7932a.png)
 
-Absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure. PLCζ1 RNA and recombinant PLCζ1 directly injected into the oocyte cytoplasm were seen to induce Ca2+ oscillations similar to those observed during fertilization.
-
-There is genetic/disease linkage: 1) Novel compound heterozygous mutations in the PLCζ1 gene in a male
-patient of family with total fertilization failure; 2) A second homozygous mutation in the same gene in a male patient of
-family 2 with partial fertilization failure.
-
 The structure of PLCζ1 consists of four EF-hand domains, X and Y catalytic domains separated by a linker, and a C2 domain. The EF-hands are involved in Ca2+ binding, the X and Y catalytic domains are responsible for the hydrolysis of PIP2, and the C2 domain is thought to anchor the protein to intracellular vesicles.
 
 ![Structure of PLCz1](https://user-images.githubusercontent.com/112560282/190644910-2634749f-dcec-4b6d-9f76-0d23aab8e5ce.png)
 
-Key References:
-- Cell and Bioscience 2021, 11(4) [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
+The participation of PLCζ1 in a standard biochemical pathway [PI signalling pathway] is known to be present in all types of cells in the body, but PLCζ1 appears to only be fully active within eggs. It is still unclear how PLCζ1 is activated in the egg cytosol.
+
+
+**References:**
+- Cell and Bioscience, 2021, 11(4) [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
 - Frontiers in Cell and Dev. Bio. 2020, 8(28) [doi: 10.3389/fcell.2020.00028](https://www.frontiersin.org/articles/10.3389/fcell.2020.00028/full)
 - Mol Genet Genomic Med. 2020 8(10): e1470 [doi: 10.1002/mgg3.1470](https://dx.doi.org/10.1002%2Fmgg3.1470)
 - Biochem. J. 2017, 474(21), 3659-3673 [doi: 10.1042/BCJ20160521](https://doi.org/10.1042/bcj20160521)
 - Reproduction, 2022, 164(1), F1-F8 [doi: 10.1530/REP-21-0477](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0477.xml)
-- Calcium Oscillations, Oocyte Activation, and Phospholipase C zeta, M.S. Islam (ed.), Calcium Signaling, Advances in Experimental Medicine and Biology 740, Chapter 50, p1095. DOI 10.1007/978-94-007-2888-2_50.
+- J. Biol. Chem. 2005, 280(35), 31011–31018 [doi:10.1074/jbc.M500629200](https://www.jbc.org/article/S0021-9258(20)79374-9/fulltext)
+- Reproduction, 2022, 164(1), E1-E4 [doi:10.1530/REP-22-0148](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-22-0148.xml)
+- Development, 2002, 129(15), 3533–3544 [doi:10.1242/dev.129.15.3533](https://journals.biologists.com/dev/article/129/15/3533/41784/PLC-a-sperm-specific-trigger-of-Ca2-oscillations)
+- J. Biol. Chem. 2015, 290(49), 29519–29530 [doi:10.1074/jbc.M115.658443](https://www.jbc.org/article/S0021-9258(20)39564-8/fulltext)
 
 There is a [whole issue of Reproduction devoted to PLCζ1](https://rep.bioscientifica.com/view/journals/rep/164/1/rep.164.issue-1.xml).
 
 Of particular interest is the [Heindryckx et al paper](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml), in the last paragraph of F46 on the left column, there is the comment of three different groups who have reported production of rhPLCζ1 and mutations, which could be helpful to the SGC team:
 
 1 https://academic.oup.com/humrep/article/26/12/3372/2914795
-
 2 https://academic.oup.com/humrep/article/26/12/3372/2914795
-
 3 https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub (They purified with a NusA tag for improved expression and solubility.)
 
  
+### Evidence PLCζ1 is essential
+
+Absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure (FF):
+-  Heterozygous mutation of 1259 C>T and 1733 T>C in male with total FF.
+-  Homozygous mutation of 1727 T>C in the same gene of a male with partial FF.
+-  Mutation 489 I>F significantly reduced Ca2+ oscillations.
+
+PLCζ1 RNA and recombinant PLCζ1 directly injected into the oocyte cytoplasm were seen to induce Ca2+ oscillations similar to those observed during fertilization. This could be used in ICSI-AOA (intracytoplasmic sperm injection-assisted oocyte activation), which is typically performed with Ca2+ ionophores.
+
+Zona pellucida and plasma membrane block to polyspermy were delayed in oocytes fertilized with PLCζ1 KO (knockout) spermatozoa, leading to polyspermy and FF.
+
+**However...**
+
+In mice with severe disruption of PLCζ1 expression, a significantly reduced litter size (~25%) was observed. This is linked to a reduction in Ca2+ oscillations, but enough to result in some fertilisation. This potentially indicates an alternative SOAF being present, thought to be PAWP (post-acrosomal sheath WW domain-binding protein), however this has never been proven. Also, this unknown SOAF can only activate oocytes in IVF but not by ICSI. (Zafar, 2021 and Nomikos, 2017)
+
+The presence of an alternative SOAF has never been proven and, especially in humans, is still questionable. (Saleh, 2020)
+
+**References:**
+- Mol. Genet. Genomic Med. 2020, 8(10), e1470 [doi:10.1002/mgg3.1470](https://onlinelibrary.wiley.com/doi/full/10.1002/mgg3.1470)
+- Fertil. Steril. 2013, 99(1), 76–85 [doi:10.1016/j.fertnstert.2012.08.035](https://www.sciencedirect.com/science/article/pii/S0015028212021231)
+- Reproduction 2022, 164(1), F39–F51 [doi:10.1530/REP-21-0387](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml)
+- Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
+- Sci. Rep. 2018, 8, 1315 [doi:10.1038/s41598-018-19497-6](https://www.nature.com/articles/s41598-018-19497-6)
+
+
+### Comparison to other PLCs
+
+* PLCζ1 is the smallest known mammalian PLC isoform and has a unique potency for stimulating Ca2+ oscillations in oocytes (100x more sensitive than PLCδ1).
+* The XY linker is unstructured with a distinctive cluster of basic amino acid residues not found in the XY-linker regions of the other PLC isoforms.
+* All PLCs except ζ and ε contain a PH (pleckstrin homology) domain, thought to bind to biological membranes.
+* PLCζ shares a 33% identity and 47% similarity with that of PLCδ1, the X&Y domains a 64% sequence similarity. (Nomikos, 2017)
+* The domain organisation of PLCζ is similar to that of plant PI-PLC, which mechanism of action still remains largely obscure.
+
+**References:**
+
+- Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
+- Reproduction, 2022, 164(1), F1-F8 [doi: 10.1530/REP-21-0477](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0477.xml)
+
 
 ### Protein/Assay
 
