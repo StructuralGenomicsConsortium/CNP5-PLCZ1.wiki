@@ -13,16 +13,15 @@ The participation of PLCζ1 in a standard biochemical pathway [PI signalling pat
 
 
 **References:**
-
-Cell and Bioscience, 2021, 11(4) [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
-Frontiers in Cell and Dev. Bio. 2020, 8(28) [doi: 10.3389/fcell.2020.00028](https://www.frontiersin.org/articles/10.3389/fcell.2020.00028/full)
-Mol Genet Genomic Med. 2020 8(10): e1470 [doi: 10.1002/mgg3.1470](https://dx.doi.org/10.1002%2Fmgg3.1470)
-Biochem. J. 2017, 474(21), 3659-3673 [doi: 10.1042/BCJ20160521](https://doi.org/10.1042/bcj20160521)
-Reproduction, 2022, 164(1), F1-F8 [doi: 10.1530/REP-21-0477](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0477.xml)
-J. Biol. Chem. 2005, 280(35), 31011–31018 [doi:10.1074/jbc.M500629200](https://www.jbc.org/article/S0021-9258(20)79374-9/fulltext)
-Reproduction, 2022, 164(1), E1-E4 [doi:10.1530/REP-22-0148](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-22-0148.xml)
-Development, 2002, 129(15), 3533–3544 [doi:10.1242/dev.129.15.3533](https://journals.biologists.com/dev/article/129/15/3533/41784/PLC-a-sperm-specific-trigger-of-Ca2-oscillations)
-J. Biol. Chem. 2015, 290(49), 29519–29530 [doi:10.1074/jbc.M115.658443](https://www.jbc.org/article/S0021-9258(20)39564-8/fulltext)
+* Cell and Bioscience, 2021, 11(4) [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
+* Frontiers in Cell and Dev. Bio. 2020, 8(28) [doi: 10.3389/fcell.2020.00028](https://www.frontiersin.org/articles/10.3389/fcell.2020.00028/full)
+* Mol Genet Genomic Med. 2020 8(10): e1470 [doi: 10.1002/mgg3.1470](https://dx.doi.org/10.1002%2Fmgg3.1470)
+* Biochem. J. 2017, 474(21), 3659-3673 [doi: 10.1042/BCJ20160521](https://doi.org/10.1042/bcj20160521)
+* Reproduction, 2022, 164(1), F1-F8 [doi: 10.1530/REP-21-0477](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0477.xml)
+* J. Biol. Chem. 2005, 280(35), 31011–31018 [doi:10.1074/jbc.M500629200](https://www.jbc.org/article/S0021-9258(20)79374-9/fulltext)
+* Reproduction, 2022, 164(1), E1-E4 [doi:10.1530/REP-22-0148](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-22-0148.xml)
+* Development, 2002, 129(15), 3533–3544 [doi:10.1242/dev.129.15.3533](https://journals.biologists.com/dev/article/129/15/3533/41784/PLC-a-sperm-specific-trigger-of-Ca2-oscillations)
+* J. Biol. Chem. 2015, 290(49), 29519–29530 [doi:10.1074/jbc.M115.658443](https://www.jbc.org/article/S0021-9258(20)39564-8/fulltext)
 
 There is a [whole issue of Reproduction](https://rep.bioscientifica.com/view/journals/rep/164/1/rep.164.issue-1.xml) devoted to PLCζ1.
 
@@ -52,11 +51,11 @@ In mice with severe disruption of PLCζ1 expression, a significantly reduced lit
 The presence of an alternative SOAF has never been proven and, especially in humans, is still questionable. (Saleh, 2020)
 
 **References:**
-Mol. Genet. Genomic Med. 2020, 8(10), e1470 [doi:10.1002/mgg3.1470](https://onlinelibrary.wiley.com/doi/full/10.1002/mgg3.1470)
-Fertil. Steril. 2013, 99(1), 76–85 [doi:10.1016/j.fertnstert.2012.08.035](https://www.sciencedirect.com/science/article/pii/S0015028212021231)
-Reproduction 2022, 164(1), F39–F51 [doi:10.1530/REP-21-0387](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml)
-Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
-Sci. Rep. 2018, 8, 1315 [doi:10.1038/s41598-018-19497-6](https://www.nature.com/articles/s41598-018-19497-6)
+* Mol. Genet. Genomic Med. 2020, 8(10), e1470 [doi:10.1002/mgg3.1470](https://onlinelibrary.wiley.com/doi/full/10.1002/mgg3.1470)
+* Fertil. Steril. 2013, 99(1), 76–85 [doi:10.1016/j.fertnstert.2012.08.035](https://www.sciencedirect.com/science/article/pii/S0015028212021231)
+* Reproduction 2022, 164(1), F39–F51 [doi:10.1530/REP-21-0387](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml)
+* Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
+* Sci. Rep. 2018, 8, 1315 [doi:10.1038/s41598-018-19497-6](https://www.nature.com/articles/s41598-018-19497-6)
 
 
 
@@ -70,8 +69,8 @@ Sci. Rep. 2018, 8, 1315 [doi:10.1038/s41598-018-19497-6](https://www.nature.com/
 
 **References:**
 
-Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
-Reproduction, 2022, 164(1), F1-F8 [doi: 10.1530/REP-21-0477](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0477.xml)
+* Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
+* Reproduction, 2022, 164(1), F1-F8 [doi: 10.1530/REP-21-0477](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0477.xml)
 
 
 
