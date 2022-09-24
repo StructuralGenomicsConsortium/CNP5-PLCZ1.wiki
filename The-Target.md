@@ -23,7 +23,7 @@ The participation of PLCζ1 in a standard biochemical pathway [PI signalling pat
 - Development, 2002, 129(15), 3533–3544 [doi:10.1242/dev.129.15.3533](https://journals.biologists.com/dev/article/129/15/3533/41784/PLC-a-sperm-specific-trigger-of-Ca2-oscillations)
 - J. Biol. Chem. 2015, 290(49), 29519–29530 [doi:10.1074/jbc.M115.658443](https://www.jbc.org/article/S0021-9258(20)39564-8/fulltext)
 
-There is a [whole issue of Reproduction] devoted to PLCζ1(https://rep.bioscientifica.com/view/journals/rep/164/1/rep.164.issue-1.xml).
+There is a [whole issue of Reproduction](https://rep.bioscientifica.com/view/journals/rep/164/1/rep.164.issue-1.xml) devoted to PLCζ1.
 
 Of particular interest is the [Heindryckx et al paper](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml), in the last paragraph of F46 on the left column, there is the comment of three different groups who have reported production of rhPLCζ1 and mutations, which could be helpful to the SGC team:
 
