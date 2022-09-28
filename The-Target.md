@@ -67,12 +67,16 @@ The presence of an alternative SOAF has never been proven and, especially in hum
 * The XY linker is unstructured with a distinctive cluster of basic amino acid residues not found in the XY-linker regions of the other PLC isoforms.
 * All PLCs except ζ and ε contain a PH (pleckstrin homology) domain, thought to bind to biological membranes.
 * PLCζ shares a 33% identity and 47% similarity with that of PLCδ1, the X&Y domains a 64% sequence similarity. (Nomikos, 2017)
-* The domain organisation of PLCζ is similar to that of plant PI-PLC, which mechanism of action still remains largely obscure.
+* The domain organisation of PLCζ is similar to that of plant PLC, which mechanism of action still remains largely obscure.
+* PLCδ is strongly inhibited by sphingomyelin. (Pawelczyk 1992)
+* From a crystal structure of PLC-β2, it appears that the XY linker, which has clusters of acidic amino acids, can cover the catalytic cleft and block access to substrates; removal of the acids in the linker causes unregulated activity of enzyme. (Sekiya 2013) However, the positively charged XY-linker of PLCζ1 does not mediate auto-inhibition, since deletion of the XY-linker of PLCζ1 significantly diminishes PIP2 hydrolysis in vitro. (Thanassoulas 2022)
 
 **References:**
 
 * Biochem. J. 2017, 474(21), 3659-3673 [doi: 10.1042/BCJ20160521](https://doi.org/10.1042/bcj20160521)
 * Reproduction, 2022, 164(1), F1-F8 [doi: 10.1530/REP-21-0477](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0477.xml)
+* Arch. Biochem. Biophys. 1992, 297(2), 328–333 [doi:10.1016/0003-9861(92)90680-U](https://www.sciencedirect.com/science/article/pii/000398619290680U)
+* Encyclopedia of Biological Chemistry, 2013, pp 467–471 [doi:10.1016/B978-0-12-378630-2.00346-7](https://www.sciencedirect.com/science/article/pii/B9780123786302003467?via%3Dihub)
 
 
 
