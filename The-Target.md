@@ -52,10 +52,12 @@ The presence of an alternative SOAF has never been proven and, especially in hum
 
 **References:**
 * Mol. Genet. Genomic Med. 2020, 8(10), e1470 [doi:10.1002/mgg3.1470](https://onlinelibrary.wiley.com/doi/full/10.1002/mgg3.1470)
+* Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
 * Fertil. Steril. 2013, 99(1), 76–85 [doi:10.1016/j.fertnstert.2012.08.035](https://www.sciencedirect.com/science/article/pii/S0015028212021231)
 * Reproduction 2022, 164(1), F39–F51 [doi:10.1530/REP-21-0387](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml)
-* Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
 * Sci. Rep. 2018, 8, 1315 [doi:10.1038/s41598-018-19497-6](https://www.nature.com/articles/s41598-018-19497-6)
+* Frontiers in Cell and Dev. Bio. 2020, 8(28) [doi: 10.3389/fcell.2020.00028](https://www.frontiersin.org/articles/10.3389/fcell.2020.00028/full)
+* Cell and Bioscience, 2021, 11(4) [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
 
 
 
