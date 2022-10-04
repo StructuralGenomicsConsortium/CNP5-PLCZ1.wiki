@@ -13,5 +13,6 @@ PLCδ (the PLC isoform with the greatest similarity to ζ) is strongly inhibited
 
 
 Searching the human phospholipases using [ChemBioPort](https://chembioport.thesgc.org/) (and relevant [paper](https://academic.oup.com/database/article/doi/10.1093/database/baac088/6718166)) highlighted that several PLA2s are inhibited by Varespladib:
+
 ![image](https://user-images.githubusercontent.com/112560282/193838294-f0522c8b-70d6-4c4a-b0d5-7594f6c56a31.png)
 
