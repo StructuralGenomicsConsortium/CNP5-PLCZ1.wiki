@@ -7,7 +7,11 @@ U-73122 (structure below) is a general PLC inhibitor, which has been used agains
 * J. Biol. Chem. 2011, 286 (14), 12407–12416 [doi:10.1074/jbc.M110.191783](https://www.sciencedirect.com/science/article/pii/S0021925820516207)
 
 
-
 PLCδ (the PLC isoform with the greatest similarity to ζ) is strongly inhibited by sphingomyelin both in the presence and in the absence of spermine, an activator of PLCδ.
 ![image](https://user-images.githubusercontent.com/112560282/193815639-4fd8a10a-8531-4f96-91bb-a3519474cc5c.png)
 * Arch. Biochem. Biophys. 1992, 297 (2), 328–333 [doi:10.1016/0003-9861(92)90680-U](https://www.sciencedirect.com/science/article/pii/000398619290680U)
+
+
+Searching the human phospholipases using [ChemBioPort](https://chembioport.thesgc.org/) (and relevant [paper](https://academic.oup.com/database/article/doi/10.1093/database/baac088/6718166)) highlighted that several PLA2s are inhibited by Varespladib:
+![image](https://user-images.githubusercontent.com/112560282/193838294-f0522c8b-70d6-4c4a-b0d5-7594f6c56a31.png)
+
