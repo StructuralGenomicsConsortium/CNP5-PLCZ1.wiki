@@ -8,7 +8,7 @@ U-73122 (structure below) is a general PLC inhibitor, which has been used agains
 
 
 PLCδ (the PLC isoform with the greatest similarity to ζ) is strongly inhibited by sphingomyelin both in the presence and in the absence of spermine, an activator of PLCδ.
-![image](https://user-images.githubusercontent.com/112560282/193815639-4fd8a10a-8531-4f96-91bb-a3519474cc5c.png)
+![image](https://user-images.githubusercontent.com/112560282/193839553-2e88216b-30e4-493b-aa07-03ac5b52e052.png)
 * Arch. Biochem. Biophys. 1992, 297 (2), 328–333 [doi:10.1016/0003-9861(92)90680-U](https://www.sciencedirect.com/science/article/pii/000398619290680U)
 
 
