@@ -31,13 +31,14 @@ This assay was used with LOPAC1280 (Library of Pharmacologically Active Compound
 
 ## Potential Inhibitors
 
-U-73122 (structure below) is a general PLC inhibitor, which has been used against PLCζ1. Rather than inhibiting the enzyme, it appears that the reduction in Ca2+ oscillations is due to another mechanism. This idea was further supported when it was shown that U-73122 had no negative effect on the activity of PLCs in a cell-free systems, and in some cases activity actually increased.
+U-73122 (structure below) is a widely used general PLC inhibitor, which has been used against PLCζ1. Rather than inhibiting the enzyme, it appears that the reduction in Ca2+ oscillations is due to another mechanism. Using cell-free systems, it has since been proven that U-73122 does not inhibit the enzyme.
 
 ![image](https://user-images.githubusercontent.com/112560282/193815854-48845452-18d8-4a79-9baa-cd322caf365e.png)
 * Neuroprotocols 1993, 3 (2), 125–133 [doi:10.1006/ncmn.1993.1046](https://www.sciencedirect.com/science/article/pii/S1058674183710463)
 * Hum. Reprod. 2012, 27 (6), 1768–1780 [doi:10.1093/humrep/des092](https://academic.oup.com/humrep/article/27/6/1768/620552)
 * Br. J. Pharmacol. 2010, 160 (6), 1295–1301 [doi:10.1111/j.1476-5381.2010.00771.x.](https://bpspubs.onlinelibrary.wiley.com/doi/full/10.1111/j.1476-5381.2010.00771.x)
 * J. Biol. Chem. 2011, 286 (14), 12407–12416 [doi:10.1074/jbc.M110.191783](https://www.sciencedirect.com/science/article/pii/S0021925820516207)
+* J. Biol. Chem. 2013, 288 (8), 5840–5848 [doi:10.1074/jbc.M112.422501](https://www.sciencedirect.com/science/article/pii/S0021925820450823)
 
 
 PLCδ (the PLC isoform with the greatest similarity to ζ) is strongly inhibited by sphingomyelin both in the presence and in the absence of spermine, an activator of PLCδ.
