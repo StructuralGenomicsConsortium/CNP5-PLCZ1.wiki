@@ -27,7 +27,7 @@ This assay was used with LOPAC1280 (Library of Pharmacologically Active Compound
 
 * J. Biol. Chem. 2018, 293 (5), 1728–1735 [doi:10.1074/jbc.RA117.000926](https://www.jbc.org/article/S0021-9258(20)38950-X/fulltext)
 * Phosphoinositides; 2021; Vol. 2251, pp 225–236 [doi:10.1007/978-1-0716-1142-5](https://link.springer.com/protocol/10.1007/978-1-0716-1142-5_17)
-* XY-69 is commercially available from [Avanti Lipds](https://avantilipids.com/news/product-spotlight-xy-69)
+* XY-69 is commercially available from [Avanti Polar Lipids](https://avantilipids.com/news/product-spotlight-xy-69)
 
 ## Potential Inhibitors
 
