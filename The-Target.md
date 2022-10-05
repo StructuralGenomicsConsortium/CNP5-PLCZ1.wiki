@@ -33,7 +33,7 @@ https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub (
 
 
  
-### Evidence PLCζ1 is essential
+## Evidence PLCζ1 is essential
 
 Absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure (FF):
 -  Heterozygous mutation of P420L and M578T in male with total FF.
@@ -61,7 +61,7 @@ The presence of an alternative SOAF has never been proven and, especially in hum
 
 
 
-### Comparison to other PLCs
+## Comparison to other PLCs
 
 * PLCζ1 is the smallest known mammalian PLC isoform and has a unique potency for stimulating Ca2+ oscillations in oocytes (100x more sensitive than PLCδ1).
 * The XY linker is unstructured with a distinctive cluster of basic amino acid residues not found in the XY-linker regions of the other PLC isoforms.
@@ -80,7 +80,7 @@ The presence of an alternative SOAF has never been proven and, especially in hum
 
 
 
-### Protein/Assay
+## Protein/Assay
 
 Total protein containing the overexpressed PLCZ1 prepared from the HEK293T cells 40 hr after transfection of wild-type and mutant PLCZ1 expression plasmids using the extraction solution.
 
