@@ -45,6 +45,20 @@ PLCδ (the PLC isoform with the greatest similarity to ζ) is strongly inhibited
 ![image](https://user-images.githubusercontent.com/112560282/193839553-2e88216b-30e4-493b-aa07-03ac5b52e052.png)
 * Arch. Biochem. Biophys. 1992, 297 (2), 328–333 [doi:10.1016/0003-9861(92)90680-U](https://www.sciencedirect.com/science/article/pii/000398619290680U)
 
+CCT129957 is a PLCγ inhibitor identified from virtual high throughput screening, using the [PLCδ crystal structure](https://pubs.acs.org/doi/abs/10.1021/bi962512p).
+
+![image](https://user-images.githubusercontent.com/112560282/194896702-ac8ca92c-8fc4-4042-b937-4171267dc30d.png)
+* Bioorg. Med. Chem. 2009, 17 (8), 3169–3176 [doi:10.1016/j.bmc.2009.02.049](https://www.sciencedirect.com/science/article/pii/S0968089609002065#bib27)
+
+D609 is an inhibitor of PC-PLCs. However, it also modifies multiple proteins, including sphingomyelin synthase and phospholipase A2. In addition, D609 chelates Zn2+ and has glutathione mimetic properties. Direct inhibition of purified mammalian PLC has not been shown.
+
+![image](https://user-images.githubusercontent.com/112560282/194904930-4a7d1509-1d00-45d7-976d-45a2170894e2.png)
+* Biochem. 2020, 59 (41), 4029–4038 [doi:10.1021/acs.biochem.0c00511](https://pubs.acs.org/doi/full/10.1021/acs.biochem.0c00511)
+
+Edelfosine is a PI-PLC inhibitor.
+
+![image](https://user-images.githubusercontent.com/112560282/194907051-0a53d75a-22ac-4780-a26f-5d58170ccd25.png)
+* Biochem. 2020, 59 (41), 4029–4038 [doi:10.1021/acs.biochem.0c00511](https://pubs.acs.org/doi/full/10.1021/acs.biochem.0c00511)
 
 Searching the human phospholipases using [ChemBioPort](https://chembioport.thesgc.org/) (and relevant [paper](https://academic.oup.com/database/article/doi/10.1093/database/baac088/6718166)) highlighted that several PLA2s are inhibited by Varespladib:
 
