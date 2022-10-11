@@ -1,8 +1,8 @@
-## Assays
+## PLC Assays
 
 Link to the relevant [issue](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/issues/1) discussing this.
 
-**1.** Previously used PLC activity assays use **tritium labelled phosphatidylinositol 4,5-biphosphate** (PIP2), as the protein is known to hydrolyse PIP2 into inositol-1,4,5-triphosphate (IP3) and diacylglycerol (DAG). The results are quantified using liquid scintillation spectrofluorimetry.
+**1.** Previously used PLC activity assays use **tritium labelled phosphatidylinositol 4,5-biphosphate** (PIP2), as the proteins are known to hydrolyse PIP2 into inositol-1,4,5-triphosphate (IP3) and diacylglycerol (DAG). The results are quantified using liquid scintillation spectrofluorimetry.
 * J. Biol. Chem. 2005, 280(35), 31011–31018 [doi:10.1074/jbc.M500629200](https://www.jbc.org/article/S0021-9258(20)79374-9/fulltext)
 * Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
 
@@ -29,7 +29,7 @@ This assay was used with LOPAC1280 (Library of Pharmacologically Active Compound
 * Phosphoinositides; 2021; Vol. 2251, pp 225–236 [doi:10.1007/978-1-0716-1142-5](https://link.springer.com/protocol/10.1007/978-1-0716-1142-5_17)
 * XY-69 is commercially available from [Avanti Polar Lipids](https://avantilipids.com/product/850168)
 
-## Potential Inhibitors
+## PLC Inhibitors
 
 U-73122 (structure below) is a widely used general PLC inhibitor, which has been used against PLCζ1. Rather than inhibiting the enzyme, it appears that the reduction in Ca2+ oscillations is due to another mechanism. Using cell-free systems, it has since been proven that U-73122 does not inhibit the enzyme.
 
