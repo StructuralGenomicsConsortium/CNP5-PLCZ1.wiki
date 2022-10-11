@@ -35,10 +35,10 @@ https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub (
  
 ## Evidence PLCζ1 is essential
 
-Absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure (FF):
--  Heterozygous mutation of P420L and M578T in male with total FF.
--  Homozygous mutation of L576P in a male with partial FF.
--  Mutation I489F significantly reduced Ca2+ oscillations.
+In humans, absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure (FF):
+-  Heterozygous mutation of P420L (Y) and M578T (C2) in male with total FF.
+-  Homozygous mutation of L576P (C2) in a male with partial FF.
+-  Mutation I489F (C2) significantly reduced Ca2+ oscillations.
 
 PLCζ1 RNA and recombinant PLCζ1 directly injected into the oocyte cytoplasm were seen to induce Ca2+ oscillations similar to those observed during fertilization. This could be used in ICSI-AOA (intracytoplasmic sperm injection-assisted oocyte activation), which is typically performed with Ca2+ ionophores.
 
