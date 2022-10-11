@@ -35,7 +35,7 @@ https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub (
  
 ## Evidence PLCζ1 is essential
 
-In humans, absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure (FF). I120M is the only point mutation that is located in the EF-hand domain of PLCZ1. Six-point mutations (R197H, L224P, H233L, L246F, L277 and S350P) are located in the X catalytic domain and four-point mutations (A384V, H398, P420L and K448N) are located in the Y catalytic domain. Finally, four point mutations (I489F, S500L, R553P and M578T) are located in the C2 domain
+In humans, absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure (FF). I120M is the only point mutation that is located in the EF-hand domain of PLCZ1. Six point mutations (R197H, L224P, H233L, L246F, L277 and S350P) are located in the X catalytic domain and four point mutations (A384V, H398, P420L and K448N) are located in the Y catalytic domain. Finally, four point mutations (I489F, S500L, R553P and M578T) are located in the C2 domain.
 
 PLCζ1 RNA and recombinant PLCζ1 directly injected into the oocyte cytoplasm were seen to induce Ca2+ oscillations similar to those observed during fertilization. This could be used in ICSI-AOA (intracytoplasmic sperm injection-assisted oocyte activation), which is typically performed with Ca2+ ionophores.
 
