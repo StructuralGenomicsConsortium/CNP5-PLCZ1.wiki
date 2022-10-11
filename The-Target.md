@@ -35,10 +35,7 @@ https://www.sciencedirect.com/science/article/pii/S0015028212021231?via%3Dihub (
  
 ## Evidence PLCζ1 is essential
 
-In humans, absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure (FF):
--  Heterozygous mutation of P420L (Y) and M578T (C2) in male with total FF.
--  Homozygous mutation of L576P (C2) in a male with partial FF.
--  Mutation I489F (C2) significantly reduced Ca2+ oscillations.
+In humans, absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure (FF). I120M is the only point mutation that is located in the EF-hand domain of PLCZ1. Six-point mutations (R197H, L224P, H233L, L246F, L277 and S350P) are located in the X catalytic domain and four-point mutations (A384V, H398, P420L and K448N) are located in the Y catalytic domain. Finally, four point mutations (I489F, S500L, R553P and M578T) are located in the C2 domain
 
 PLCζ1 RNA and recombinant PLCζ1 directly injected into the oocyte cytoplasm were seen to induce Ca2+ oscillations similar to those observed during fertilization. This could be used in ICSI-AOA (intracytoplasmic sperm injection-assisted oocyte activation), which is typically performed with Ca2+ ionophores.
 
@@ -51,10 +48,10 @@ In mice with severe disruption of PLCζ1 expression, a significantly reduced lit
 The presence of an alternative SOAF has never been proven and, especially in humans, is still questionable. (Saleh, 2020)
 
 **References:**
+* Reproduction 2022, 164(1), F39–F51 [doi:10.1530/REP-21-0387](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml)
 * Mol. Genet. Genomic Med. 2020, 8(10), e1470 [doi:10.1002/mgg3.1470](https://onlinelibrary.wiley.com/doi/full/10.1002/mgg3.1470)
 * Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
 * Fertil. Steril. 2013, 99(1), 76–85 [doi:10.1016/j.fertnstert.2012.08.035](https://www.sciencedirect.com/science/article/pii/S0015028212021231)
-* Reproduction 2022, 164(1), F39–F51 [doi:10.1530/REP-21-0387](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml)
 * Sci. Rep. 2018, 8, 1315 [doi:10.1038/s41598-018-19497-6](https://www.nature.com/articles/s41598-018-19497-6)
 * Frontiers in Cell and Dev. Bio. 2020, 8(28) [doi: 10.3389/fcell.2020.00028](https://www.frontiersin.org/articles/10.3389/fcell.2020.00028/full)
 * Cell and Bioscience, 2021, 11(4) [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
