@@ -60,6 +60,10 @@ The presence of an alternative SOAF has never been proven and, especially in hum
 
 ## Comparison to other PLCs
 
+![image](https://user-images.githubusercontent.com/112560282/195362766-e962ccc2-87a5-414a-bf83-0a240820adc0.png)
+
+Sequence identity (blue) and similarity (red) between mammalian PLC isoforms. [Saunders 2002](https://journals.biologists.com/dev/article/129/15/3533/41784/PLC-a-sperm-specific-trigger-of-Ca2-oscillations)
+
 * PLCζ1 is the smallest known mammalian PLC isoform and has a unique potency for stimulating Ca2+ oscillations in oocytes (100x more sensitive than PLCδ1).
 * The XY linker is unstructured with a distinctive cluster of basic amino acid residues not found in the XY-linker regions of the other PLC isoforms.
 * All PLCs except ζ and ε contain a PH (pleckstrin homology) domain, thought to bind to biological membranes.
