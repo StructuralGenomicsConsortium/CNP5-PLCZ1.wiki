@@ -1,9 +1,18 @@
+## Mechanism
+
+The following mechanism of PIP2 hydrolysis has been proposed using crystal structures of PLCδ1 from rat:
+![image](https://user-images.githubusercontent.com/112560282/195365488-6908fc63-2f27-4029-aad4-7141a5de3d7c.png)
+![image](https://user-images.githubusercontent.com/112560282/195365523-39909266-dd1e-4b77-a571-6880038f89ac.png)
+
+Nature 1996, 380, 595–602 [doi:10.1038/380595a0](nature.com/articles/380595a0);
+Biochemistry 1997, 36 (7), 1704–1718 [doi:10.1021/bi962512p](https://pubs.acs.org/doi/abs/10.1021/bi962512p)
+
 ## PLC Assays
 
 Link to the relevant [issue](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/issues/1) discussing this.
 
 **1.** Previously used PLC activity assays use **tritium labelled phosphatidylinositol 4,5-biphosphate** (PIP2), as the proteins are known to hydrolyse PIP2 into inositol-1,4,5-triphosphate (IP3) and diacylglycerol (DAG). The results are quantified using liquid scintillation spectrofluorimetry.
-* J. Biol. Chem. 2005, 280(35), 31011–31018 [doi:10.1074/jbc.M500629200](https://www.jbc.org/article/S0021-9258(20)79374-9/fulltext)
+* J. Biol. Chem. 2005, 280 (35), 31011–31018 [doi:10.1074/jbc.M500629200](https://www.jbc.org/article/S0021-9258(20)79374-9/fulltext)
 * Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
 
 
@@ -19,7 +28,8 @@ This assay was used with LOPAC1280 (Library of Pharmacologically Active Compound
 
 ![image](https://user-images.githubusercontent.com/112560282/194033988-9c3f0888-d224-4420-81cc-17684c8fdd1b.png)
 
- J. Biol. Chem. 2013, 288 (8), 5840–5848 [doi:10.1074/jbc.M112.422501](https://www.sciencedirect.com/science/article/pii/S0021925820450823)
+J. Biol. Chem. 2013, 288 (8), 5840–5848 [doi:10.1074/jbc.M112.422501](https://www.sciencedirect.com/science/article/pii/S0021925820450823);
+ACS Chem. Biol. 2011, 6 (3), 223–228 [doi:10.1021/cb100308n](https://pubs.acs.org/doi/10.1021/cb100308n)
 
      
 **4.** **XY-69** is a fluorogenic reporter that preferentially partitions into membranes therefore can be used to measure the activity of PLCs as either purified enzymes or in cellular lysates. Cleavage of XY-69 was detected at 520 nm after excitation at 485 nm.
@@ -30,6 +40,8 @@ This assay was used with LOPAC1280 (Library of Pharmacologically Active Compound
 * XY-69 is commercially available from [Avanti Polar Lipids](https://avantilipids.com/product/850168)
 
 ## PLC Inhibitors
+
+**There are no inhibitors of PLCs with well-defined mechanism of actions.**
 
 U-73122 (structure below) is a widely used general PLC inhibitor, which has been used against PLCζ1. Rather than inhibiting the enzyme, it appears that the reduction in Ca2+ oscillations is due to another mechanism. Using cell-free systems, it has since been proven that U-73122 does not inhibit the enzyme.
 
