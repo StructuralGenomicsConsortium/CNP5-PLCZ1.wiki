@@ -7,6 +7,11 @@ The following mechanism of PIP2 hydrolysis has been proposed using crystal struc
 Nature 1996, 380, 595–602 [doi:10.1038/380595a0](nature.com/articles/380595a0);
 Biochemistry 1997, 36 (7), 1704–1718 [doi:10.1021/bi962512p](https://pubs.acs.org/doi/abs/10.1021/bi962512p)
 
+It has been suggested that the positive charge at the N-terminal EF hand and C-terminal of XY-linker electrostatically attracts the negatively charged PIP2:
+
+![image](https://user-images.githubusercontent.com/112560282/195367819-4bf31aa1-b2bb-4434-b6ae-53217ddb7ea5.png)
+Biochem. J. 2017, 474 (21), 3659–3673 [doi:10.1042/BCJ20160521](https://portlandpress.com/biochemj/article/474/21/3659/49523/The-role-and-mechanism-of-action-of-sperm-PLC-zeta)
+
 ## PLC Assays
 
 Link to the relevant [issue](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/issues/1) discussing this.
