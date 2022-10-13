@@ -1,6 +1,6 @@
 ## Mechanism
 
-The following mechanism of PIP2 hydrolysis has been proposed using crystal structures of PLCδ1 from rat:
+The following mechanism of PIP2 hydrolysis has been proposed using crystal structures of PLCδ1 from rat. The positive residues interacting with the phosphate groups at the 4 and 5 positions of the inositol ring explain PLC preferences for PI(4,5)P2. The structure also indicates that the active site cannot accommodate a PI with a phosphate in the 3-position, which aligns with known substrates.
 ![image](https://user-images.githubusercontent.com/112560282/195365488-6908fc63-2f27-4029-aad4-7141a5de3d7c.png)
 ![image](https://user-images.githubusercontent.com/112560282/195365523-39909266-dd1e-4b77-a571-6880038f89ac.png)
 
