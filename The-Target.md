@@ -7,6 +7,8 @@ Human phospholipase C zeta 1 (Uniprot [Q86YW0](https://www.uniprot.org/uniprot/Q
 
 The structure of PLCζ1 consists of four EF-hand domains, X and Y catalytic domains separated by a linker, and a C2 domain. The EF-hands are involved in Ca2+ binding, the X and Y catalytic domains are responsible for the hydrolysis of PIP2, and the C2 domain is thought to anchor the protein to intracellular vesicles.
 
+Replacement of the EF hands of PLCζ1 with those of PLCδ1 reduces Ca2+ selectivity in vivo, but PIP2 hydrolysis in vitro still occurs. Similarly, replacement of the C2 domain of PLCζ1 with that of PLCδ1 abolishes Ca2+ oscillations in vivo, but catalytic activity in vitro is unchanged
+
 ![Structure of PLCz1](https://user-images.githubusercontent.com/112560282/190644910-2634749f-dcec-4b6d-9f76-0d23aab8e5ce.png)
 
 The participation of PLCζ1 in a standard biochemical pathway [PI signalling pathway] is known to be present in all types of cells in the body, but PLCζ1 appears to only be fully active within eggs. It is still unclear how PLCζ1 is activated in the egg cytosol.
