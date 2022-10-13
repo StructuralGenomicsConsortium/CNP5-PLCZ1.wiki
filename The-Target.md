@@ -74,6 +74,7 @@ Sequence identity (blue) and similarity (red) between mammalian PLC isoforms. [S
 * From a crystal structure of PLC-β2, it appears that the XY linker, which has clusters of acidic amino acids, can cover the catalytic cleft and block access to substrates; removal of the acids in the linker causes unregulated activity of enzyme. (Sekiya 2013) However, the positively charged XY-linker of PLCζ1 does not mediate auto-inhibition, since deletion of the XY-linker of PLCζ1 significantly diminishes PIP2 hydrolysis in vitro. (Thanassoulas 2022)
 * PLCβ is activated through interactions with G proteins.
 * PLCγ is activated through the phosphorylation of a tyrosine residue in the XY-linker.
+* PLCβ and PLCγ are typically activated by extracellular stimuli and are termed first line PLCs, whereas PLCδ, ε, η and ζ are activated by intracellular stimuli and known as secondary PLCs.
 
 **References:**
 
