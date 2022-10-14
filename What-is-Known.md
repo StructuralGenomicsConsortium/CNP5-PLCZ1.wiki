@@ -62,6 +62,12 @@ PLCδ (the PLC isoform with the greatest similarity to ζ) is strongly inhibited
 ![image](https://user-images.githubusercontent.com/112560282/193839553-2e88216b-30e4-493b-aa07-03ac5b52e052.png)
 * Arch. Biochem. Biophys. 1992, 297 (2), 328–333 [doi:10.1016/0003-9861(92)90680-U](https://www.sciencedirect.com/science/article/pii/000398619290680U)
 
+RHC 80267 (also known as U-57908) is a general PLC inhibitor.
+
+![image](https://user-images.githubusercontent.com/112560282/195814218-cc60bcb1-6096-4793-b42c-b9dcc8390828.png)
+* Phospholipase C. In: Islam, M. (eds) Calcium Signaling. Advances in Experimental Medicine and Biology, vol 1131. Springer [doi:10.1007/978-3-030-12457-1_9](https://pubmed.ncbi.nlm.nih.gov/31646512/)
+
+
 CCT129957 is a PLCγ inhibitor identified from virtual high throughput screening, using the [PLCδ crystal structure](https://pubs.acs.org/doi/abs/10.1021/bi962512p).
 
 ![image](https://user-images.githubusercontent.com/112560282/194896702-ac8ca92c-8fc4-4042-b937-4171267dc30d.png)
