@@ -82,6 +82,7 @@ Sequence identity (blue) and similarity (red) between mammalian PLC isoforms. [S
 * Biochem. J. 2017, 474(21), 3659-3673 [doi: 10.1042/BCJ20160521](https://doi.org/10.1042/bcj20160521)
 * Reproduction, 2022, 164(1), F1-F8 [doi: 10.1530/REP-21-0477](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0477.xml)
 * Encyclopedia of Biological Chemistry, 2013, pp 467–471 [doi:10.1016/B978-0-12-378630-2.00346-7](https://www.sciencedirect.com/science/article/pii/B9780123786302003467?via%3Dihub)
+* Phospholipase C. In: Islam, M. (eds) Calcium Signaling. Advances in Experimental Medicine and Biology, vol 1131. Springer [doi:10.1007/978-3-030-12457-1_9](https://pubmed.ncbi.nlm.nih.gov/31646512/)
 
 
 
