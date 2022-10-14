@@ -72,8 +72,9 @@ Sequence identity (blue) and similarity (red) between mammalian PLC isoforms. [S
 * PLCζ shares a 33% identity and 47% similarity with that of PLCδ1, the X&Y domains a 64% sequence similarity. (Nomikos, 2017)
 * The domain organisation of PLCζ is similar to that of plant PLC, which mechanism of action still remains largely obscure.
 * From a crystal structure of PLC-β2, it appears that the XY linker, which has clusters of acidic amino acids, can cover the catalytic cleft and block access to substrates; removal of the acids in the linker causes unregulated activity of enzyme. (Sekiya 2013) However, the positively charged XY-linker of PLCζ1 does not mediate auto-inhibition, since deletion of the XY-linker of PLCζ1 significantly diminishes PIP2 hydrolysis in vitro. (Thanassoulas 2022)
-* PLCβ is activated through interactions with G proteins.
-* PLCγ is activated through the phosphorylation of a tyrosine residue in the XY-linker.
+* PLCβ is activated through interactions with G proteins and GTPases such as Rac.
+* PLCγ is activated through the phosphorylation of a tyrosine residue in the XY-linker and by GTPases such as Rac.
+* PLCε is activated through interactions with G proteins and GTPases such as Ras.
 * PLCβ and PLCγ are typically activated by extracellular stimuli and are termed first line PLCs, whereas PLCδ, ε, η and ζ are activated by intracellular stimuli and known as secondary PLCs.
 
 **References:**
