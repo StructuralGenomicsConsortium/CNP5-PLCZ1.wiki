@@ -4,7 +4,7 @@ The following mechanism of PIP2 hydrolysis has been proposed using crystal struc
 ![image](https://user-images.githubusercontent.com/112560282/195365488-6908fc63-2f27-4029-aad4-7141a5de3d7c.png)
 ![image](https://user-images.githubusercontent.com/112560282/195365523-39909266-dd1e-4b77-a571-6880038f89ac.png)
 
-Nature 1996, 380, 595–602 [doi:10.1038/380595a0](nature.com/articles/380595a0);
+Nature 1996, 380, 595–602 [doi:10.1038/380595a0](https://www.nature.com/articles/380595a0);
 Biochemistry 1997, 36 (7), 1704–1718 [doi:10.1021/bi962512p](https://pubs.acs.org/doi/abs/10.1021/bi962512p)
 
 It has been suggested that the positive charge at the N-terminal EF hand and C-terminal of XY-linker electrostatically attracts the negatively charged PIP2:
