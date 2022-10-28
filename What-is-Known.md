@@ -34,8 +34,8 @@ This assay was used with LOPAC1280 (Library of Pharmacologically Active Compound
 ![image](https://user-images.githubusercontent.com/112560282/194033988-9c3f0888-d224-4420-81cc-17684c8fdd1b.png)
 
 J. Biol. Chem. 2013, 288 (8), 5840–5848 [doi:10.1074/jbc.M112.422501](https://www.sciencedirect.com/science/article/pii/S0021925820450823);
-ACS Chem. Biol. 2011, 6 (3), 223–228 [doi:10.1021/cb100308n](https://pubs.acs.org/doi/10.1021/cb100308n)
-IS this commercially available under the name PLCglow? [KTX bio](https://www.fishersci.com/shop/products/plcglow-50ug/NC1647355)
+ACS Chem. Biol. 2011, 6 (3), 223–228 [doi:10.1021/cb100308n](https://pubs.acs.org/doi/10.1021/cb100308n);
+Is WH-15 commercially available under the name PLCglow? [KTX bio](https://www.fishersci.com/shop/products/plcglow-50ug/NC1647355)
 
      
 **4.** **XY-69** is a fluorogenic reporter that preferentially partitions into membranes therefore can be used to measure the activity of PLCs as either purified enzymes or in cellular lysates. Cleavage of XY-69 was detected at 520 nm after excitation at 485 nm.
