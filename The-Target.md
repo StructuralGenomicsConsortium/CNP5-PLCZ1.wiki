@@ -58,7 +58,7 @@ The presence of an alternative SOAF has never been proven and, especially in hum
 * Frontiers in Cell and Dev. Bio. 2020, 8(28) [doi: 10.3389/fcell.2020.00028](https://www.frontiersin.org/articles/10.3389/fcell.2020.00028/full)
 * Cell and Bioscience, 2021, 11(4) [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
 
-
+A discussion about whether purified PLCζ1 would be a useful reagent that could make fertilisation more effective is in [issue #4](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/issues/4). Karl Swann commented that it would be useful and has been tried, but there are issues with the stability of the isolated protein and dose calibration.
 
 ## Comparison to other PLCs
 
