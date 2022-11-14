@@ -86,7 +86,7 @@ Sequence identity (blue) and similarity (red) between mammalian PLC isoforms. [S
 
 
 
-## Protein/Assay
+## Protein Expression
 
 Total protein containing the overexpressed PLCZ1 prepared from the HEK293T cells 40 hr after transfection of wild-type and mutant PLCZ1 expression plasmids using the extraction solution.
 
@@ -106,8 +106,15 @@ PLCz_FL_BV_CHIS
 PLCz_FL_BV_CFLAG  
 PLCz_FL_BV_BM  
 
-These constructs now entered the test expression pipeline and once successful, we will proceed with the large-scale expression and purification of the best expressing construct.
+**October 2022 update**
 
+PLCζ1 is known to be quite unstable. The above BV constructs were unsuccessful and attempts by Madison Edwards with a NusA tag in _E.coli_ and using cell free expression also did not work.
+
+Madison expressed and purified PLCζ1 with a His6-MBP tag from _E.coli_. The yield is quite low and contains truncated protein (image).
+
+![Picture1](https://user-images.githubusercontent.com/112560282/201703634-42082cdd-7fbb-4e5e-9657-604bb08b5608.png)
+
+Different constructs and tags will be tested.
 
 
 ### Which Species?
