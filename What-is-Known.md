@@ -48,7 +48,7 @@ Is WH-15 commercially available under the name PLCglow? [KTX bio](https://www.fi
 * Phosphoinositides; 2021; Vol. 2251, pp 225–236 [doi:10.1007/978-1-0716-1142-5](https://link.springer.com/protocol/10.1007/978-1-0716-1142-5_17)
 * XY-69 is commercially available from [Avanti Polar Lipids](https://avantilipids.com/product/850168)
 
-**6.** Another commercially available assay that has been used to measure PLC activity is [IP-one Gq](https://uk.cisbio.eu/ip-one-gq-kit-40451), which measures inositol monophosphate (IP1), a metabolite of IP3 produced following phospholipase C activation and used as a proxy of Gq activation. This works when PLCs are activated by G protein-coupled receptors, such as for PLCγ [doi:10.1126/sciadv.abp9688](https://www.science.org/doi/10.1126/sciadv.abp9688). It is not known whether this is the case for PLCζ1, therefore this assay was not considered initially.
+**6.** Another commercially available assay that has been used to measure PLC activity is [IP-one Gq](https://uk.cisbio.eu/ip-one-gq-kit-40451), which measures inositol monophosphate (IP1), a metabolite of IP3 produced following phospholipase C activation and used as a proxy of Gq activation. This assay has been shown to work for PLCγ [doi:10.1126/sciadv.abp9688](https://www.science.org/doi/10.1126/sciadv.abp9688).
 
 ## PLC Inhibitors
 
