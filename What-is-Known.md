@@ -16,7 +16,7 @@ Biochem. J. 2017, 474 (21), 3659–3673 [doi:10.1042/BCJ20160521](https://portla
 
 Link to the relevant [issue](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/issues/1) discussing this.
 
-**1.** One assay to measure PLC activity uses [Aldol 518](https://www.biosynth.com/p/EA175486/2484873-17-6-aldol-518-myo-inositol-1-phosphat) as a substrate for hydrolysis and [Aldol 355](https://www.biosynth.com/p/EA175365/2484872-84-4-aldol-355-fluorescence-enhancer) as a fluorescence enhancer. Hydrolysis was measured in a continuous format with excitation at 510 nm and emission filter at 618 nm.
+**1.** One assay to measure PLC activity uses [Aldol 518](https://www.biosynth.com/p/EA175486/2484873-17-6-aldol-518-myo-inositol-1-phosphat) as a substrate for hydrolysis and [Aldol 355](https://www.biosynth.com/p/EA175365/2484872-84-4-aldol-355-fluorescence-enhancer) as a fluorescence enhancer. Hydrolysis was measured in a continuous format with excitation at 510 nm and emission at 618 nm.
 * Sci. Adv. 2022, 8 (25), 1-16 [doi:10.1126/sciadv.abp9688](https://www.science.org/doi/10.1126/sciadv.abp9688)
 
 **2.** Previously used PLC activity assays use **tritium labelled phosphatidylinositol 4,5-biphosphate** (PIP2), as the proteins are known to hydrolyse PIP2 into inositol-1,4,5-triphosphate (IP3) and diacylglycerol (DAG). The results are quantified using liquid scintillation spectrofluorimetry.
