@@ -93,3 +93,13 @@ Searching the human phospholipases using [ChemBioPort](https://chembioport.thesg
 
 ![image](https://user-images.githubusercontent.com/112560282/193838294-f0522c8b-70d6-4c4a-b0d5-7594f6c56a31.png)
 
+
+## Similar work on other PLCs
+
+PLCγ1 is often mutated and highly expressed in several cancers and PLCγ2 is thought to be protective against Alzheimer’s disease ([doi:10.1007/978-3-030-12457-1_9](https://www.researchgate.net/publication/336774725_Phospholipase_C)), therefore there are several research groups investigating these proteins. 
+
+Matilda Katan _et al._ have used PLCglow (WH-15), Aldol 518 and IP-one assays to study PLCγ1 activity _in vitro_. They have also used GFP-tagged protein to measure the amount of IP1 produced _in vivo_. Sci. Adv. 2022, 8 (25), 1-16 [doi:10.1126/sciadv.abp9688](https://www.science.org/doi/10.1126/sciadv.abp9688)
+
+John Sondek and Qisheng Zhang published WH-15 and XY-69 as fluorogenic reporters for PLC activity assays. The LOPAC1280 collection was screened using WH-15 with PLCδ1, as discussed above ([doi:10.1074/jbc.M112.422501](https://www.sciencedirect.com/science/article/pii/S0021925820450823)). The same collection was screened using XY-69 with PLC-γ1 and -γ2 as a proof of principle ([doi:10.1021/acs.biochem.0c00511](https://pubs.acs.org/doi/abs/10.1021/acs.biochem.0c00511)). In a call, they mentioned that WH-15 can give false positives as the fluorescence wavelength is similar to that of some small molecules. They said that when carefully following the [protocol](https://link.springer.com/protocol/10.1007/978-1-0716-1142-5_17), XY-69 gives very reproducible results. They also suggested testing ATP and ATA for binding to PLCζ1 as they found positive results with PLCγs.
+
+Tim Richardson and Brent Clayton at TREAT-AD have been investigating activators of PLCγ2. They have synthesised and used a WH-15 derivative, C8CF3C, to measure activity of PLCγ2 in solution ([doi:10.5281/zenodo.6568028](https://zenodo.org/record/6568028#.Y3eyOHbP2Uk)) and a substrate, C16CF3, to measure PLCγ2’s surface enzymatic activity when the substrate was embedded in a micelle or liposome ([doi:10.5281/zenodo.6994971](https://zenodo.org/record/6994971#.Y3e2U3bP2Uk)).
