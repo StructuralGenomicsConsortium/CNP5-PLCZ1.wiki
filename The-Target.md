@@ -119,10 +119,4 @@ Different constructs and tags will be tested.
 
 ### Which Species?
 
-There was a discussion in 2022 between the team and the BMGF about which animal model would be suitable for PLCz1 drug screening and if it would be worth checking if the rodent form can be expressed and purified. If the homology is significantly different, this may not help us in the long run. This brings into play bigger picture the discussion around translational aspects of rodent vs. human fertility, which is a longer discussion.  Ultimately, the rodent form may be a good first pass but ultimately, we will need the human form as well.  
-
-
-
-### Related Proteins/Assays
-
-Discussion in March 2022 with Tim Richardson from Indiana University, who is working on a target-enabling package for PLC gamma. They have set up a number of assays (DSF, ITC, liposome based assay, solution based assay, CESTA) and Tim has offered help with assays and they could also share molecules. PLC gamma is more complex than the zeta form and has a different activation mechanism, because it contains a complex regulatory unit with SH2 domains between the 2 catalytic domains. Therefore probably not all cellular assays will be transferrable to our isoform. For the PCLgamma project they did an affinity based selection screen at SAMDI Tech. The screen is expensive but Samdi Tech offers a feasibility screen which is for free. Maybe this is an option for us that should be actioned?
+There was a discussion in 2022 between the team and the BMGF about which animal model would be suitable for PLCz1 drug screening and if it would be worth checking if the rodent form can be expressed and purified. If the homology is significantly different, this may not help us in the long run. This brings into play bigger picture the discussion around translational aspects of rodent vs. human fertility, which is a longer discussion.  Ultimately, the rodent form may be a good first pass but ultimately, we will need the human form as well.
