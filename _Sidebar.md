@@ -3,7 +3,7 @@
 
 [[Rules of Participation]]
 
-[[The Target]]
+[[PLCz1]]
 
 ### Structure-Activity Relationships
 
