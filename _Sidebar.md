@@ -1,7 +1,8 @@
 ### Background
-[[Origins of this Project]]
 
 [[Rules of Participation]]
+
+[[Origins of this Project]]
 
 [[PLCz1]]
 
