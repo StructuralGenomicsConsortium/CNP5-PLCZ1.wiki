@@ -4,8 +4,7 @@
 
 After discussion with Michail Nomikos, Madison expressed and purified PLCζ1 with a His6-MBP tag from _E. coli_. This gave the best results yet, but the yield was still quite low and contained another band on the gel (image). This unwanted band is thought to be GroEL.
 
-![Picture1](https://user-images.githubusercontent.com/112560282/201703634-42082cdd-7fbb-4e5e-9657-604bb08b5608.png)
-![Picturegel](https://user-images.githubusercontent.com/112560282/210378330-e19dd7e9-8cf7-4483-80dc-308ecd658638.png)
+![Picturegel](https://user-images.githubusercontent.com/112560282/210379390-2e93e24c-249c-42c6-b91f-1c089315b115.png)
 
 
 ### August 2022
