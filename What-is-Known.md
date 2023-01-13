@@ -16,20 +16,20 @@ Biochem. J. 2017, 474 (21), 3659–3673 [doi:10.1042/BCJ20160521](https://portla
 
 Link to the relevant [issue](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/issues/1) discussing this.
 
-**1.** One assay to measure PLC activity uses [Aldol 518](https://www.biosynth.com/p/EA175486/2484873-17-6-aldol-518-myo-inositol-1-phosphat) as a substrate for hydrolysis and [Aldol 355](https://www.biosynth.com/p/EA175365/2484872-84-4-aldol-355-fluorescence-enhancer) as a fluorescence enhancer. Hydrolysis was measured in a continuous format with excitation at 510 nm and emission at 618 nm.
+**1.** One assay to measure PLC activity uses [Aldol 518](https://www.biosynth.com/p/EA175486/2484873-17-6-aldol-518-myo-inositol-1-phosphat) as a substrate for hydrolysis and [Aldol 355](https://www.biosynth.com/p/EA175365/2484872-84-4-aldol-355-fluorescence-enhancer) as a fluorescence enhancer. Hydrolysis was measured in a continuous format with excitation at 510 nm and emission at 618 nm with PLCgamma. This Aldol 518 substrate (image below) is based on PI rather than PIP2, therefore we are not certain it will be accepted by PLCz1.
 * Sci. Adv. 2022, 8 (25), 1-16 [doi:10.1126/sciadv.abp9688](https://www.science.org/doi/10.1126/sciadv.abp9688)
+
+![image](https://user-images.githubusercontent.com/112560282/212292704-3c4340b7-4480-4ca9-83a0-579343c5a3bd.png)
+
 
 **2.** Previously used PLC activity assays use **tritium labelled phosphatidylinositol 4,5-biphosphate** (PIP2), as the proteins are known to hydrolyse PIP2 into inositol-1,4,5-triphosphate (IP3) and diacylglycerol (DAG). The results are quantified using liquid scintillation spectrofluorimetry.
 * J. Biol. Chem. 2005, 280 (35), 31011–31018 [doi:10.1074/jbc.M500629200](https://www.jbc.org/article/S0021-9258(20)79374-9/fulltext)
 * Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
 
 
-**3.** There are some **commercially available colorimetric assays** that provide a chromogenic compound and lyophilised PLC which can be mixed with a tissue sample and provide colorimetric measurement of activity at 405 nm.
-[https://www.abcam.com/phospholipase-c-activity-assay-kit-colorimetric-ab273343.html](https://www.abcam.com/phospholipase-c-activity-assay-kit-colorimetric-ab273343.html)
-
 John Sondek's group have researched two fluorogenic reporters that seem to be general for all PLC isoforms: WH-15 and XY-69.
 
-**4.** **WH-15** is cleaved by PLC to form 6-aminoquinoline, which can be excited at 355 nm then detected at 535 nm. This was used with PLCδ1, PLCβ2, and PLCγ1 therefore the authors speculate it could be applicable to all PLC isozymes. 
+**3.** **WH-15** is cleaved by PLC to form 6-aminoquinoline, which can be excited at 355 nm then detected at 535 nm. This was used with PLCδ1, PLCβ2, and PLCγ1 therefore the authors speculate it could be applicable to all PLC isozymes. 
 ![image](https://user-images.githubusercontent.com/112560282/194032950-8d89ae74-3e88-4574-ad4e-48efa2ffe44f.png)
 
 This assay was used with LOPAC1280 (Library of Pharmacologically Active Compounds 1280), and 3 small molecules were identified that inhibited >80% of the phospholipase activity of PLCδ1, however it was mentioned that they may not be optimal inhibitors due to poor cell permeability, insufficient potency, or unaccounted nonspecific effects.
@@ -41,14 +41,14 @@ ACS Chem. Biol. 2011, 6 (3), 223–228 [doi:10.1021/cb100308n](https://pubs.acs.
 Is WH-15 commercially available under the name PLCglow? [KTX bio](https://www.fishersci.com/shop/products/plcglow-50ug/NC1647355)
 
      
-**5.** **XY-69** is a fluorogenic reporter that preferentially partitions into membranes therefore can be used to measure the activity of PLCs as either purified enzymes or in cellular lysates. Cleavage of XY-69 was detected at 520 nm after excitation at 485 nm.
+**4.** **XY-69** is a fluorogenic reporter that preferentially partitions into membranes therefore can be used to measure the activity of PLCs as either purified enzymes or in cellular lysates. Cleavage of XY-69 was detected at 520 nm after excitation at 485 nm.
 ![image](https://user-images.githubusercontent.com/112560282/194033460-d2abc783-65cf-4d8a-9fc5-8848a98a6f44.png)
 
 * J. Biol. Chem. 2018, 293 (5), 1728–1735 [doi:10.1074/jbc.RA117.000926](https://www.jbc.org/article/S0021-9258(20)38950-X/fulltext)
 * Phosphoinositides; 2021; Vol. 2251, pp 225–236 [doi:10.1007/978-1-0716-1142-5](https://link.springer.com/protocol/10.1007/978-1-0716-1142-5_17)
 * XY-69 is commercially available from [Avanti Polar Lipids](https://avantilipids.com/product/850168)
 
-**6.** Another commercially available assay that has been used to measure PLC activity is [IP-one Gq](https://uk.cisbio.eu/ip-one-gq-kit-40451), which measures inositol monophosphate (IP1), a metabolite of IP3 produced following phospholipase C activation and used as a proxy of Gq activation. This assay has been shown to work for PLCγ [doi:10.1126/sciadv.abp9688](https://www.science.org/doi/10.1126/sciadv.abp9688).
+**5.** Another commercially available assay that has been used to measure PLC activity is [IP-one Gq](https://uk.cisbio.eu/ip-one-gq-kit-40451), which measures inositol monophosphate (IP1), a metabolite of IP3 produced following phospholipase C activation and used as a proxy of Gq activation. This assay has been shown to work for PLCγ [doi:10.1126/sciadv.abp9688](https://www.science.org/doi/10.1126/sciadv.abp9688).
 
 ## PLC Inhibitors
 
