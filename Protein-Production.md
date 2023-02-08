@@ -1,3 +1,22 @@
+### January 2023
+(work performed in the Halabelian group)
+
+Attempts at expressing full length PLCζ1 from chicken, mouse, macaque, cow, pig and horse were all unsuccessful, with no desired protein observed.
+
+
+### December 2022
+(work performed in the Halabelian group)
+
+MBP-PLCζ1 (1-608 and 105-608) were expressed & purified in the presence of 100 μM CaCl2. Also included 10% glycerol in all buffers. This did not provide any better results than previous experiments.
+
+![Picture1](https://user-images.githubusercontent.com/112560282/217522949-55ee5ba9-a1f4-4a46-be64-59ba1c6eb779.png)
+
+A test expression of MBP-PLCζ1 with loop deletions (65-608 Δ302-343) had decent expression but GroEL still present. Attempts to remove GroEL by washing with ATP and an ATP analogue did not work. Other loop deletion constructs had good expression but protein was insoluble.
+
+Expression of different PLCζ1 constructs (His tagged 1-608, 58-608, 105-608 and 140-608) in mammalian cells was unsuccessful, with no desired protein seen in anti-flag western blots.
+
+Genscript were also unable to purify PLCζ1 (1-608) from HEK293 cells.
+
 
 ### October 2022
 (work performed in the Halabelian group)
