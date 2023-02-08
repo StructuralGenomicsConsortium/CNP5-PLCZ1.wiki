@@ -2,13 +2,14 @@
 
 [[Rules of Participation]]
 
+[[The Story So Far]]
+
 [[Origins of this Project]]
 
 [[PLCz1]]
 
 [[Protein Production]]
 
-[[The Story So Far]]
 
 ### Structure-Activity Relationships
 
