@@ -1,0 +1,15 @@
+### Background
+
+The Structural Genomics Consortium (SGC) has been funded by the Bill & Melinda Gates Foundation to research protein reagents and chemical probes for several potential drug targets for new, safe and effective non-hormonal contraceptives. One promising protein target is human phospholipase C zeta 1 (PLCζ1).
+
+PLCζ1 (Uniprot [Q86YW0](https://www.uniprot.org/uniprot/Q86YW0)) is a critical sperm oocyte-activator factor (SOAF) found within sperm. It catalyses the hydrolysis of phosphatidylinositol 4,5-biphosphate (PIP2) into inositol-1,4,5-triphosphate (IP3) and diacylglycerol (DAG). Once released, IP3 is then able to bind to its receptors (IP3R) located in specialised compartments of the endoplasmic reticulum (ER) membrane and release intracellular calcium (Ca2+) from the ER. These Ca2+ oscillations are vital for successful fertilisation. More information on PLCζ1 and evidence that it is essential for fertilisation is presented [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/PLCz1).
+
+![image](https://user-images.githubusercontent.com/112560282/217531035-9c7c38c2-ba0a-4ea6-bcb2-bb2255263e62.png)
+
+### Protein Production
+
+Work on recombinantly expressing this protein has taken place in the Halabelian group at SGC Toronto. So far, it has been difficult to express and purify PLCζ1 from _E. Coli_, insect or mammalian cells. Attempts have included a range of tags and deletion constructs. Current progress is described [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/Protein-Production).
+
+### Assays
+
+It is important that we have a simple, cost-effective assay for PLCζ1. While working on improving the expression system, we want to be able to quickly check if the protein is active. Once we have protein, we want to be able to quickly screen small molecules to see if they bind/inhibit PLCζ1. Potential assays are described [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/What-is-Known), with the current plan to use WH-15 to check for activity and Aldol 518 to screen a library of compounds.
