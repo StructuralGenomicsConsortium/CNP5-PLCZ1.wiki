@@ -1,11 +1,11 @@
 ### January 2023
-(work performed in the Halabelian group)
+(work performed by Madison Edwards in the Halabelian group)
 
 Attempts at expressing full length PLCζ1 from chicken, mouse, macaque, cow, pig and horse were all unsuccessful, with no desired protein observed.
 
 
 ### December 2022
-(work performed in the Halabelian group)
+(work performed by Madison Edwards in the Halabelian group)
 
 MBP-PLCζ1 (1-608 and 105-608) were expressed & purified in the presence of 100 μM CaCl2. Also included 10% glycerol in all buffers. This did not provide any better results than previous experiments.
 
@@ -19,7 +19,7 @@ Genscript were also unable to purify PLCζ1 (1-608) from HEK293 cells.
 
 
 ### October 2022
-(work performed in the Halabelian group)
+(work performed by Madison Edwards in the Halabelian group)
 
 After discussion with Michail Nomikos, Madison expressed and purified PLCζ1 with a His6-MBP tag from _E. coli_. This gave the best results yet, but the yield was still quite low and contained another band on the gel (image). This unwanted band is thought to be GroEL.
 
@@ -27,7 +27,7 @@ After discussion with Michail Nomikos, Madison expressed and purified PLCζ1 wit
 
 
 ### August 2022
-(work performed in the Halabelian group)
+(work performed by Madison Edwards in the Halabelian group)
 
 Madison Edwards has tried expressing PLCζ1 with a NusA tag in _E. coli_. There was a large amount of protein expressed, including the desired construct, however it was insoluble and was found in the cell pellet.
 
