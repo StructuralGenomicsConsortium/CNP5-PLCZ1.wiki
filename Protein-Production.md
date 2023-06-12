@@ -1,7 +1,25 @@
+
+### May 2023
+(work performed by Opher Gileadi)
+
+Opher has been using 3 main approaches in _E. coli_:
+* high-throughput split GFP-based screening of engineered PLCζ1 mutants based on alignment of PLCζ1 from different animals
+* increasing structural stability with [PROSS](https://fleishmanlab.weizmann.ac.il/servers/pross/step/pross-terms/)-identified mutants
+* scanning loop deletions to see if the X-Y linker can be made more stable
+
+SDS PAGE of total lysates show PLCζ1 is being expressed, however, when attempting to purify the protein, only GroEL was observed, similar to previous results from Madison.
+
+
+### March 2023
+(work performed by Dalia Barsyte-Lovejoy and Peter Loppnau)
+
+Dalia performed mammalian expression of human PLCζ1 that is codon optimised for humans. Expression appears to be successful, however all bands seen in a western blot are shorter than expected, with the largest appearing to correspond to the loss of the EF hands (this is just through mass on a gel, mass spec has not been performed). 
+
+
 ### January 2023
 (work performed by Madison Edwards in the Halabelian group)
 
-Attempts at expressing full length PLCζ1 from chicken, mouse, macaque, cow, pig and horse were all unsuccessful, with no desired protein observed.
+Attempts at expressing full length PLCζ1 from chicken, mouse, macaque, cow, pig and horse in _E. coli_ were all unsuccessful, with no desired protein observed.
 
 
 ### December 2022
