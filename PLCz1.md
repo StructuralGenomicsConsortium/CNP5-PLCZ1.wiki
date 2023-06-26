@@ -47,10 +47,10 @@ Zona pellucida and plasma membrane blocks to polyspermy were delayed in oocytes 
 
 In mice with severe disruption of PLCζ1 expression, a significantly reduced litter size (~25%) was observed. This is linked to a reduction in Ca2+ oscillations, but enough to result in some fertilisation. This potentially indicates an alternative SOAF being present, thought to be PAWP (post-acrosomal sheath WW domain-binding protein), however this has never been proven. Also, this unknown SOAF can only activate oocytes in IVF but not by ICSI. (Zafar, 2021 and Nomikos, 2017) "The presence of an alternative SOAF has never been proven and, especially in humans, is still questionable." (Saleh, 2020)
 
-The difference in calcium oscillations between human and mice oocytes has also been highlighted; mouse oocytes are much more likely to show Ca2+ oscillations and they are more sensitive to IP3R-induced Ca2+ release than human oocytes because they have higher ATP levels (Thanassoulas, 2022). It has been shown that strontium activates mice oocytes, but not human oocytes (Lu, 2018). The importance of PLCz1 in human fertilization is strongly supported by the abundance of mutations that have been identified in the PLCz1 gene of patients with oocyte activation deficiencies, resulting in fertilization failure, as listed in the review by Thanassoulas.
+The difference in calcium oscillations between human and mice oocytes has also been highlighted; mouse oocytes are much more likely to show Ca2+ oscillations and they are more sensitive to IP3R-induced Ca2+ release than human oocytes because they have higher ATP levels (Thanassoulas, 2022). It has been shown that strontium activates mice oocytes, but not human oocytes (Lu, 2018). Another study found that injection of PLCζ1 RNA or SrCl2 treatment lead to improved fertilisation in mice with KO PLCζ1 (Hirose, 2023). The importance of PLCz1 in human fertilization is strongly supported by the abundance of mutations that have been identified in the PLCz1 gene of patients with oocyte activation deficiencies, resulting in fertilization failure, as listed in the review by Thanassoulas.
 
 **References:**
-* Reproduction 2022, 164(1), F39–F51 [doi:10.1530/REP-21-0387](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml)
+* Reproduction, 2022, 164(1), F39–F51 [doi:10.1530/REP-21-0387](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0387.xml)
 * Mol. Genet. Genomic Med. 2020, 8(10), e1470 [doi:10.1002/mgg3.1470](https://onlinelibrary.wiley.com/doi/full/10.1002/mgg3.1470)
 * Biochem. J. 2017, 474, 1003–1016 [doi:10.1042/BCJ20161057](https://pubmed.ncbi.nlm.nih.gov/28270562/)
 * Fertil. Steril. 2013, 99(1), 76–85 [doi:10.1016/j.fertnstert.2012.08.035](https://www.sciencedirect.com/science/article/pii/S0015028212021231)
@@ -59,6 +59,7 @@ The difference in calcium oscillations between human and mice oocytes has also b
 * Cell and Bioscience, 2021, 11(4) [doi: 10.1186/s13578-020-00520-1](https://cellandbioscience.biomedcentral.com/articles/10.1186/s13578-020-00520-1)
 * Reproduction, 2022, 164(1), F1-F8 [doi: 10.1530/REP-21-0477](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-21-0477.xml)
 * Human Reproduction Open, 2018, 2018(3), 1-11 [10.1093/hropen/hoy005](https://academic.oup.com/hropen/article/2018/3/hoy005/4965053) 
+* Life, 2023, 13(4)  [doi:10.3390/life13040980](https://doi.org/10.3390/life13040980)
 
 A discussion about whether purified PLCζ1 would be a useful reagent that could make fertilisation more effective is in [issue #4](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/issues/4). Karl Swann commented that it would be useful and has been tried, but there are issues with the stability of the isolated protein and dose calibration.
 
