@@ -1,3 +1,15 @@
+### June 2023
+(work performed by Madison Edwards and Alma Seitova)
+
+Attempts at expressing full length PLCζ1 from chicken, mouse and macaque in Baculovirus/SF9 system were successful, with results confirmed using an anti-FLAG western blot.
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/7bb322d5-ec8e-4a1a-9290-7155b08cf91b)
+
+Full-length macaque and mouse PLCζ1s expressed in Baculovirus/SF9 system were purified. These were confirmed by an anti-FLAG western blot. From the SDS-PAGE, it appears that macaque is a monomer whereas mouse is a dimer. The activity of these proteins has been confirmed by Nuvisan using an IP-one assay.
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/f0d716b5-2327-4dc0-bffc-011f2d6b4213)
+
+
 ### May 2023
 (work performed by Opher Gileadi)
 
@@ -16,13 +28,13 @@ Dalia performed mammalian expression of human PLCζ1 that is codon optimised for
 
 
 ### January 2023
-(work performed by Madison Edwards in the Halabelian group)
+(work performed by Madison Edwards)
 
 Attempts at expressing full length PLCζ1 from chicken, mouse, macaque, cow, pig and horse in _E. coli_ were all unsuccessful, with no desired protein observed.
 
 
 ### December 2022
-(work performed by Madison Edwards in the Halabelian group)
+(work performed by Madison Edwards)
 
 MBP-PLCζ1 (1-608 and 105-608) were expressed & purified in the presence of 100 μM CaCl2. Also included 10% glycerol in all buffers. This did not provide any better results than previous experiments.
 
@@ -36,7 +48,7 @@ Genscript were also unable to purify PLCζ1 (1-608) from HEK293 cells.
 
 
 ### October 2022
-(work performed by Madison Edwards in the Halabelian group)
+(work performed by Madison Edwards)
 
 After discussion with Michail Nomikos, Madison expressed and purified PLCζ1 with a His6-MBP tag from _E. coli_. This gave the best results yet, but the yield was still quite low and contained another band on the gel (image). This unwanted band is thought to be GroEL.
 
@@ -44,7 +56,7 @@ After discussion with Michail Nomikos, Madison expressed and purified PLCζ1 wit
 
 
 ### August 2022
-(work performed by Madison Edwards in the Halabelian group)
+(work performed by Madison Edwards)
 
 Madison Edwards has tried expressing PLCζ1 with a NusA tag in _E. coli_. There was a large amount of protein expressed, including the desired construct, however it was insoluble and was found in the cell pellet.
 
