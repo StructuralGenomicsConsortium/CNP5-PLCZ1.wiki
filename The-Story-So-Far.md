@@ -8,8 +8,8 @@ PLCζ1 (Uniprot [Q86YW0](https://www.uniprot.org/uniprot/Q86YW0)) is a critical 
 
 ### Protein Production
 
-Work on recombinantly expressing this protein has taken place in the Halabelian group at SGC Toronto. So far, it has been difficult to express and purify PLCζ1 from _E. Coli_, insect or mammalian cells. Attempts have included a range of tags and deletion constructs. Current progress is described [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/Protein-Production).
+Work on recombinantly expressing this protein has taken place at SGC Toronto and SGC Karolinska. So far, it has been difficult to express and purify human PLCζ1 from _E. Coli_, insect or mammalian cells. Attempts have included a range of tags and deletion constructs. Work has therefore turned to animal PLCζ1 constructs, expressed in insect cells. Current progress is described [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/Protein-Production).
 
 ### Assays
 
-It is important that we have a simple, cost-effective assay for PLCζ1. While working on improving the expression system, we want to be able to quickly check if the protein is active. Once we have protein, we want to be able to quickly screen small molecules to see if they bind/inhibit PLCζ1. Potential assays are described [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/What-is-Known), with the current plan to use WH-15 to check for activity and Aldol 518 to screen a library of compounds.
+It is important that we have a simple, cost-effective assay for PLCζ1. While working on improving the expression system, we want to be able to quickly check if the protein is active. Once we have protein, we want to be able to quickly screen small molecules to see if they bind/inhibit PLCζ1. Potential assays are described [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/What-is-Known), with XY-69, IP-one and Aldol 518 assays currently in use by Nuvisan and/or the SGC.
