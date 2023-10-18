@@ -1,3 +1,27 @@
+### October 2023
+(work performed by Elnur Aliyev and Karl Swann)
+
+Chicken, mouse and human (with chaperone contaminent) PLCζ1 were injected into mouse eggs by Elnur and Karl. All proteins were seen to give a calcium response.
+
+![Picture5](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/fd834a05-a055-447c-90be-c8585da85092)
+
+
+### September 2023
+(work performed by Madison Edwards, Eve Carter, Peter Loppnau, Dalia Barsyte-Lovejoy, Magdalena Szewczyk)
+
+Madison has purified full length PLCζ1 from chicken. This has been confirmed to be active by Nuvisan in an IP-one assay. The activity was seen to be similar after the protein was stored at room temperature for 2 h.
+
+![Picture3](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/7e5efcee-45ad-4e95-820e-dff8f0889d11)
+
+Eve has aligned chicken and human PLCζ1 sequences - overall there is 62% identity and 68% identity in the X and Y domains. Overlaying the AlphaFold structures of the X and Y catalytic domains of human and chicken PLCζ1, they are very similar other than the disordered loop region.
+
+![Picture](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/1f33b653-5de6-4e63-bd55-cfb7017e3d5e)
+
+Dalia and Magda measured the thermal stability of human, chicken and macfa PLCζ1 in a HiBiT CETSA assay.
+
+![Picture4](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/ebe6b8cb-619f-429f-b2a7-ec62731f74b4)
+
+
 ### June 2023
 (work performed by Madison Edwards and Alma Seitova)
 
