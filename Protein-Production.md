@@ -1,7 +1,7 @@
 ### October 2023
 (work performed by Elnur Aliyev and Karl Swann)
 
-Chicken, mouse and human (with chaperone contaminent) PLCζ1 were injected into mouse eggs by Elnur and Karl. All proteins were seen to give a calcium response.
+Chicken, mouse and human (with chaperone contaminant) PLCζ1 were injected into mouse eggs by Elnur and Karl. All proteins were seen to give a calcium response.
 
 ![Picture5](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/fd834a05-a055-447c-90be-c8585da85092)
 
