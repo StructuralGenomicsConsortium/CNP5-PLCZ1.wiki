@@ -102,6 +102,146 @@ Expression in insect cells of PLCζ1 with a biotin tag was scaled up to 4 L, as 
 
 ## Which Species?
 
-There was a discussion in 2022 between the team and the BMGF about which animal model would be suitable for PLCz1 drug screening and if it would be worth checking if the rodent form can be expressed and purified. If the homology is significantly different, this may not help us in the long run. This brings into play bigger picture the discussion around translational aspects of rodent vs. human fertility, which is a longer discussion.  Ultimately, the rodent form may be a good first pass but ultimately, we will need the human form as well.
-
 Unless otherwise stated, all of the protein production efforts above involve full length human PLCζ1.
+
+Christine Orengo and Vaishali Waman (UCL Structural & Molecular Biology) have looked at the similarities of the different orthologs discussed above. Multiple sequence alignment (MSA) and Scorecons analyses indicate that active site is highly conserved across active site residues. Catalytic residues are H311 and H356. 
+<html xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=PowerPoint.Slide>
+<meta name=Generator content="Microsoft PowerPoint 15">
+
+<!--tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+td
+	{padding-top:1.0px;
+	padding-right:1.0px;
+	padding-left:1.0px;
+	mso-ignore:padding;
+	color:windowtext;
+	font-size:18.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Arial;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;}
+.oa1
+	{border-top:1.0pt solid white;
+	border-right:1.0pt solid white;
+	border-bottom:3.0pt solid white;
+	border-left:1.0pt solid white;
+	background:#4472C4;
+	mso-pattern:auto none;
+	text-align:justify;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa2
+	{border-top:1.0pt solid white;
+	border-right:1.0pt solid white;
+	border-bottom:3.0pt solid white;
+	border-left:1.0pt solid white;
+	background:#4472C4;
+	mso-pattern:auto none;
+	text-align:center;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa3
+	{border-top:1.0pt solid white;
+	border-right:1.0pt solid white;
+	border-bottom:3.0pt solid white;
+	border-left:1.0pt solid white;
+	background:#4472C4;
+	mso-pattern:auto none;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa4
+	{border-top:3.0pt solid white;
+	border-right:1.0pt solid white;
+	border-bottom:1.0pt solid white;
+	border-left:1.0pt solid white;
+	background:#4472C4;
+	mso-pattern:auto none;
+	text-align:justify;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa5
+	{border-top:3.0pt solid white;
+	border-right:1.0pt solid white;
+	border-bottom:1.0pt solid white;
+	border-left:1.0pt solid white;
+	background:#CFD5EA;
+	mso-pattern:auto none;
+	text-align:justify;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa6
+	{border:1.0pt solid white;
+	background:#4472C4;
+	mso-pattern:auto none;
+	text-align:justify;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa7
+	{border:1.0pt solid white;
+	background:#E9EBF5;
+	mso-pattern:auto none;
+	text-align:justify;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+.oa8
+	{border:1.0pt solid white;
+	background:#CFD5EA;
+	mso-pattern:auto none;
+	text-align:justify;
+	vertical-align:top;
+	padding-left:5.4pt;
+	padding-right:5.4pt;}
+-->
+
+</head>
+
+<body>
+<!--StartFragment-->
+
+
+
+Active site position    (rat:2ISD) | H311 | N312 | E341 | D343 | H356 | E390 | K438 | K440 | S522 | R549 | Y551
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+Human | H | N | E | D | H | E | K | K | S | R | Y
+Mouse | H | N | E | D | H | E | K | K | S | R | Y
+Macfa | H | N | E | D | H | E | K | K | S | R | Y
+Chicken | H | N | E | D | H | E | K | K | S | R | Y
+Scorecons score | 1 | 1 | 1 | 1 | 1 | 1 | 0.83 | 0.94 | 1 | 1 | 1
+
+
+
+<!--EndFragment-->
+</body>
+
+</html>
+
+Note: the Scorecons score is calculated using Valdar program and MSA of a total of 52 mammal species (DOPs: 73.3). 
+
+The catalytic domains are compared using structural superposition in Chimera. There is structural conservation of active site region across rat delta (tan), human (orange), macfa (grey), mouse (light blue) and chicken (khaki).
+
+![image](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/de318898-a7b2-4eb4-a9d6-dcb956c6a8b1)
+
+
+
