@@ -2,22 +2,22 @@
 
 [[Rules of Participation]]
 
-[[The Story So Far]]
-
 [[Origins of this Project]]
 
-[[PLCz1]]
+[[The Story So Far]]
 
-[[Protein Production]]
+### PLCz1
 
-
-### Structure-Activity Relationships
+[[PLCz1 Background]]
 
 [[What is Known]]
+
+[[Protein Production]]
 
 [[Biological Data Not Yet Incorporated into this Wiki]]
 
 ### Synthetic Chemistry
+
 [[Synthetic Chemistry Overview]]
 
 [[Surrounding Chemical Space]]
@@ -25,6 +25,8 @@
 [[Desirable Compounds Not Yet Synthesised]]
 
 ### Sources of Data
+
+[[Meetings]]
 
 [[Sources of Data]]
 
