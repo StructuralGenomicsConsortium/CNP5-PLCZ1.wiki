@@ -5,13 +5,13 @@ Human phospholipase C zeta 1 (Uniprot [Q86YW0](https://www.uniprot.org/uniprot/Q
 
 ![PLCz1 for Ca2+ oscillations](https://user-images.githubusercontent.com/112560282/190640861-96c3f247-91d7-4187-a50b-0f8405e7932a.png)
 
-The structure of PLCζ1 consists of four EF-hand domains, X and Y catalytic domains separated by a linker, and a C2 domain. The EF-hands are involved in Ca2+ binding, the X and Y catalytic domains are responsible for the hydrolysis of PIP2, and the C2 domain is thought to anchor the protein to intracellular vesicles.
+PLCζ1 is localised in the perinuclear theca. The structure of PLCζ1 consists of four EF-hand domains, X and Y catalytic domains separated by a linker, and a C2 domain. The EF-hands are involved in Ca2+ binding, the X and Y catalytic domains are responsible for the hydrolysis of PIP2, and the C2 domain is thought to anchor the protein to intracellular vesicles. 
 
-Replacement of the EF hands of PLCζ1 with those of PLCδ1 reduces Ca2+ selectivity in vivo, but PIP2 hydrolysis in vitro still occurs. Similarly, replacement of the C2 domain of PLCζ1 with that of PLCδ1 abolishes Ca2+ oscillations in vivo, but catalytic activity in vitro is unchanged
+Replacement of the EF hands of PLCζ1 with those of PLCδ1 reduces Ca2+ selectivity in vivo, but PIP2 hydrolysis in vitro still occurs. Similarly, replacement of the C2 domain of PLCζ1 with that of PLCδ1 abolishes Ca2+ oscillations in vivo, but catalytic activity in vitro is unchanged.
 
 ![Structure of PLCz1](https://user-images.githubusercontent.com/112560282/190644910-2634749f-dcec-4b6d-9f76-0d23aab8e5ce.png)
 
-The participation of PLCζ1 in a standard biochemical pathway [PI signalling pathway] is known to be present in all types of cells in the body, but PLCζ1 appears to only be fully active within eggs. It is still unclear how PLCζ1 is activated in the egg cytosol.
+The PI signalling pathway is known to be present in all types of cells in the body, but PLCζ1 appears to only be fully active within eggs. It is still unclear how PLCζ1 is activated in the egg cytosol.
 
 
 **References:**
@@ -24,17 +24,18 @@ The participation of PLCζ1 in a standard biochemical pathway [PI signalling pat
 * Reproduction, 2022, 164(1), E1-E4 [doi:10.1530/REP-22-0148](https://rep.bioscientifica.com/view/journals/rep/164/1/REP-22-0148.xml)
 * Development, 2002, 129(15), 3533–3544 [doi:10.1242/dev.129.15.3533](https://journals.biologists.com/dev/article/129/15/3533/41784/PLC-a-sperm-specific-trigger-of-Ca2-oscillations)
 * J. Biol. Chem. 2015, 290(49), 29519–29530 [doi:10.1074/jbc.M115.658443](https://www.jbc.org/article/S0021-9258(20)39564-8/fulltext)
+* Int. J. Mol. Sci. 2024, 25(2), 1344 [doi: 10.3390/ijms25021344](https://doi.org/10.3390/ijms25021344)
 
 There was a [whole issue of Reproduction](https://rep.bioscientifica.com/view/journals/rep/164/1/rep.164.issue-1.xml) devoted to PLCζ1 in 2022.
 
  
 ## Evidence PLCζ1 is essential
 
-In humans, absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure (FF). I120M is the only point mutation that is located in the EF-hand domain of PLCZ1. Six point mutations (R197H, L224P, H233L, L246F, L277 and S350P) are located in the X catalytic domain and four point mutations (A384V, H398, P420L and K448N) are located in the Y catalytic domain. Finally, four point mutations (I489F, S500L, R553P and M578T) are located in the C2 domain. (Thanassoulas, 2022) A more recent study discovered some other PLCζ1 mutations which have caused infertility in human males: 403_404del, I489S, and W536X (Lin, 2023).
-
-PLCζ1 RNA and recombinant PLCζ1 directly injected into the oocyte cytoplasm were seen to induce Ca2+ oscillations similar to those observed during fertilization. This could be used in ICSI-AOA (intracytoplasmic sperm injection-assisted oocyte activation), which is typically performed with Ca2+ ionophores.
+In humans, absence or mutations of PLCζ1 in the sperm head have been associated with failure to signal Ca2+ oscillations and therefore fertilisation failure (FF). I120M is the only point mutation that is located in the EF-hand domain of PLCZ1. Six point mutations (R197H, L224P, H233L, L246F, L277 and S350P) are located in the X catalytic domain and four point mutations (A384V, H398P, P420L and K448N) are located in the Y catalytic domain. Finally, four point mutations (I489F, S500L, R553P and M578T) are located in the C2 domain. (Thanassoulas, 2022) A more recent study discovered some other PLCζ1 mutations which have caused infertility in human males: 403_404del, I489S, and W536X (Lin, 2023).
 
 Zona pellucida and plasma membrane blocks to polyspermy were delayed in oocytes fertilized with PLCζ1 KO (knockout) spermatozoa, leading to polyspermy and FF.
+
+PLCζ1 RNA and recombinant PLCζ1 directly injected into the oocyte cytoplasm were seen to induce Ca2+ oscillations similar to those observed during fertilization. This could be used in ICSI-AOA (intracytoplasmic sperm injection-assisted oocyte activation), which is typically performed with Ca2+ ionophores.
 
 **However...**
 
@@ -56,7 +57,7 @@ The difference in calcium oscillations between human and mice oocytes has been h
 * Front. Cell Dev. Biol. 2023, 11 [doi: 10.3389/fcell.2023.1193248](https://doi.org/10.3389/fcell.2023.1193248)
 * Cells 2023, 12(24) [doi: 10.3390/cells12242809](https://doi.org/10.3390/cells12242809)
 
-A discussion about whether purified PLCζ1 would be a useful reagent that could make fertilisation more effective is in [issue #4](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/issues/4). Karl Swann commented that it would be useful and has been tried, but there are issues with the stability of the isolated protein and dose calibration.
+PLCζ1 RNA and recombinant PLCζ1 directly injected into the oocyte cytoplasm were seen to induce Ca2+ oscillations similar to those observed during fertilization. A discussion about whether recombinant human PLCζ1 would be a useful reagent that could make fertilisation more effective is in [issue #4](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/issues/4). Karl Swann commented that it would be useful and has been tried, but there are issues with the stability of the isolated protein and dose calibration. There is an interesting review (Int. J. Mol. Sci. 2024, 25(2), 1344 [doi: 10.3390/ijms25021344](https://doi.org/10.3390/ijms25021344)) that discusses advancements in this field.
 
 ## Comparison to other PLCs
 
