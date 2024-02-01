@@ -1,4 +1,4 @@
-### Aldol 518 Assay
+## Aldol 518 Assay
 
 Below is the natural hydrolysis reaction of PLCs: 
 
@@ -10,7 +10,7 @@ Matilda Katan used Aldol 518 as a fluorogenic reporter and Aldol 355 as a fluore
 ![image](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/69d3d4ba-94e4-44dc-9d12-75e3bbd9c177)
 
 
-### Assay optimisation
+## Assay optimisation
 
 Aldol 518 is derived from PI rather than PIP2. It is known that PLCγ more readily accepts PI than PLCζ1, therefore we were pleased to see that this assay worked with PLCζ1 from humans (contains contaminent), chicken and mouse.
 
