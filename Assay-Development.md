@@ -14,7 +14,8 @@ Matilda Katan used Aldol 518 as a fluorogenic reporter and Aldol 355 as a fluore
 
 Aldol 518 is derived from PI rather than PIP2. It is known that PLCγ more readily accepts PI than PLCζ1, therefore we were pleased to see that this assay worked with PLCζ1 from humans (contains contaminent), chicken and mouse.
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/6b9386db-ba51-4ea6-bcd6-4f6aaa51bb27)
+![Picture1](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/f7019e88-8cd4-4992-abac-d24708ff00fe)
+
 **Assay buffer**: 50 mM HEPES-KOH, 150 mM KCl, 3 mM EGTA, 3.08 mM CaCl2, 0.5 mM TCEP, and BSA (50 µg/ml) [pH 7.0]
 
 **Assay concentrations**: 25 µM of Aldol 518, 125 µM of Aldol 355, x nM PLCζ1.
