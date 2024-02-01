@@ -14,6 +14,8 @@
 
 [[Protein Production]]
 
+[[Assay Development]]
+
 [[Biological Data Not Yet Incorporated into this Wiki]]
 
 ### Synthetic Chemistry
