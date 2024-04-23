@@ -17,7 +17,7 @@ Biochem. J. 2017, 474 (21), 3659–3673 [doi:10.1042/BCJ20160521](https://portla
 Link to the relevant [issue](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/issues/1) discussing this.
 
 ### Aldol 518
-One assay to measure PLC activity uses [Aldol 518](https://www.biosynth.com/p/EA175486/2484873-17-6-aldol-518-myo-inositol-1-phosphat) as a substrate for hydrolysis and [Aldol 355](https://www.biosynth.com/p/EA175365/2484872-84-4-aldol-355-fluorescence-enhancer) as a fluorescence enhancer. Hydrolysis was measured in a continuous format with excitation at 510 nm and emission at 618 nm with PLCγ. This Aldol 518 substrate (image below) is based on PI rather than PIP2, therefore we are not certain it will be accepted by PLCz1.
+One assay to measure PLC activity uses [Aldol 518](https://www.biosynth.com/p/EA175486/2484873-17-6-aldol-518-myo-inositol-1-phosphat) as a substrate for hydrolysis and [Aldol 355](https://www.biosynth.com/p/EA175365/2484872-84-4-aldol-355-fluorescence-enhancer) as a fluorescence enhancer. Hydrolysis was measured in a continuous format with excitation at 510 nm and emission at 618 nm with PLCγ. This assay has been developed for use with PLCζ1, as described [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/Assay-Development).
 
 ![image](https://user-images.githubusercontent.com/112560282/212292704-3c4340b7-4480-4ca9-83a0-579343c5a3bd.png)
 
