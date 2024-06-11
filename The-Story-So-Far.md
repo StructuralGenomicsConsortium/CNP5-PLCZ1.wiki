@@ -12,4 +12,11 @@ Work on recombinantly expressing this protein has taken place at SGC Toronto and
 
 ### Assays
 
-It is important that we have a simple, cost-effective assay for PLCζ1. While working on improving the expression system, we want to be able to quickly check if the protein is active. Once we have protein, we want to be able to quickly screen small molecules to see if they inhibit PLCζ1 activity. Potential assays are described [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/What-is-Known), with XY-69, IP-one and Aldol 518 assays in use by Nuvisan and/or the SGC. Currently, the Aldol 518 assay is being used by the SGC to screen potential inhibitors, as in [Assay Results](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/Assay-Results).
+It is important that we have a simple, cost-effective assay for PLCζ1. While working on improving the expression system, we want to be able to quickly check if the protein is active. Once we have protein, we want to be able to quickly screen small molecules to see if they inhibit PLCζ1 activity. Potential assays are described [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/What-is-Known), with XY-69, IP-one and Aldol 518 assays in use by Nuvisan and/or the SGC. Currently, the Aldol 518 assay is being used by the SGC to screen potential inhibitors, as in [Assay Results](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/Assay-Results) and below.
+
+![Picture1](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/6141a53b-8823-4431-b273-e34931b53dc0)
+![Picture3](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/d9572026-6968-435d-a9c5-fbe0e5b2ea30)
+
+**Assay buffer**: 50 mM HEPES-KOH, 70 mM KCl, 1.0 mM CaCl2, 0.5 mM TCEP [pH 7.0].
+
+**Assay concentrations**: 20 µL containing 100 µM of Aldol 518, 500 µM of Aldol 355, 250 nM chPLCζ1 + 250/2.5 µM compound
