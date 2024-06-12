@@ -10,6 +10,8 @@ PLCζ1 (Uniprot [Q86YW0](https://www.uniprot.org/uniprot/Q86YW0)) is a critical 
 
 Work on recombinantly expressing this protein has taken place at SGC Toronto and SGC Karolinska. There have been difficulties expressing and purifying human PLCζ1 from _E. Coli_, insect or mammalian cells. Attempts have included a range of tags and deletion constructs. Work has therefore turned to animal PLCζ1 constructs, expressed in insect cells. Mouse and chicken PLCζ1 have been successfully expressed in SF9 cells and purified. Multiple sequence alignment and overlaid alphafold structures have been used to confirm that the active sites of human, mouse and chicken PLCζ1 are similar. Current progress is described [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/Protein-Production).
 
+![image](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/de318898-a7b2-4eb4-a9d6-dcb956c6a8b1)
+
 ### Assays
 
 It is important that we have a simple, cost-effective assay for PLCζ1. While working on improving the expression system, we want to be able to quickly check if the protein is active. Once we have protein, we want to be able to quickly screen small molecules to see if they inhibit PLCζ1 activity. Potential assays are described [here](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/What-is-Known), with XY-69, IP-one and Aldol 518 assays in use by Nuvisan and/or the SGC. Currently, the Aldol 518 assay is being used by the SGC to screen potential inhibitors, as in [Assay Results](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/Assay-Results) and below.
