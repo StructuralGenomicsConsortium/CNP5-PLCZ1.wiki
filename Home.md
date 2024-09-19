@@ -1,1 +1,1 @@
-Welcome to the CNP5-PLCZ1 wiki!
+Welcome to the CNP5-PLCZ1 wiki. You can navigate with the menu to the right. The aim of the wiki is to summarise the current status of the project. Detailed discussions can be found in the Issues.
