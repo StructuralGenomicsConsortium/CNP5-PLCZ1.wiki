@@ -41,3 +41,15 @@ Matilda’s compounds only have a small effect on PLCζ1. Only I may be a weak i
 
 ![Picture6](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/0a81352a-21ae-463a-ab75-c75f2e94cb4f)
 
+***
+
+The SGC has a donated chemical probes library, containing probes developed by pharmaceutical companied and academic institutes. Learn more about DCPs and request the set free of charge [here](https://www.sgc-ffm.uni-frankfurt.de/).
+
+266 compounds were screened and below are the best 24 at three different concentrations. The compound names can be found [here](https://github.com/user-attachments/files/17291846/DCP.compounds.layout.pdf) and their structures [here](https://www.sgc-ffm.uni-frankfurt.de/).
+
+**Assay concentrations**: 20 µL containing 100 µM of Aldol 518, 500 µM of Aldol 355, 250 nM chPLCζ1 + 1/10/50 µM compound
+
+![Picture1](https://github.com/user-attachments/assets/5a6019c1-cfaa-48b4-8b54-796ddd48ba2d)
+
+
+
