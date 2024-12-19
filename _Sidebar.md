@@ -14,6 +14,8 @@
 
 [[Protein Production]]
 
+[[Assay Information]]
+
 [[Assay Results]]
 
 [[Protein Crystallisation]]
