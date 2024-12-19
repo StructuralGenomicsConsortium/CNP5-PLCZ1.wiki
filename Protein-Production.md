@@ -1,3 +1,10 @@
+## Successful production of chicken PLCζ1
+
+Madison has successfully expressed and purified chicken PLCζ1 in Baculovirus/SF9 system. This protein was found to be active in multiple assays, gave a calcium response when injected into eggs, and has been [crystallised](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/wiki/Protein-Crystallisation#april-2024).
+
+A detailed description of protein production efforts is below, together with comparisons between human and chicken PLCζ1.
+
+## PLCζ1 Production Timeline
 
 ### November 2023
 (work performed by Christine Orengo and Vaishali Waman)
