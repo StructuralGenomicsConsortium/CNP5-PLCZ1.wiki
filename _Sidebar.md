@@ -14,21 +14,16 @@
 
 [[Protein Production]]
 
+### Results
+
 [[Assay Information]]
 
-[[Assay Results]]
+[[Aldol Assay Results]]
+
+[[ASMS Results]]
 
 [[Protein Crystallisation]]
 
-[[Biological Data Not Yet Incorporated into this Wiki]]
-
-### Synthetic Chemistry
-
-[[Synthetic Chemistry Overview]]
-
-[[Surrounding Chemical Space]]
-
-[[Desirable Compounds Not Yet Synthesised]]
 
 ### Sources of Data
 
