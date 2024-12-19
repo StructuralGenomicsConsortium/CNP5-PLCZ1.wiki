@@ -18,7 +18,7 @@
 
 [[Assay Information]]
 
-[[Assay Results]]
+[[Aldol Assay Results]]
 
 [[ASMS Results]]
 
