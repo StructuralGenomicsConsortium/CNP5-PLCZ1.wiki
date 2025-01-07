@@ -13,7 +13,7 @@ Matilda Katan used Aldol 518 as a fluorogenic reporter and Aldol 355 as a fluore
 
 ## Calcium Oscillations
 
-As previously described, during fertilisation, mammalian eggs are activated by a prolonged series of oscillations in the intracellular free Ca2+ concentration. These oscillations can be monitored with any number of Ca2+-sensitive fluorescent dyes. This technique has been described at [doi:10.1007/978-1-62703-191-2_16](https://doi.org/10.1007/978-1-62703-191-2_16).
+As previously described, during fertilisation, mammalian eggs are activated by a prolonged series of oscillations in the intracellular free Ca2+ concentration. These oscillations can be monitored with any number of Ca2+-sensitive fluorescent dyes. This technique has been described at [doi:10.1007/978-1-62703-191-2_16](https://doi.org/10.1007/978-1-62703-191-2_16). Any compound which inhibits PLCζ1 should disrupt this pattern.
 
 ![Picture5](https://github.com/StructuralGenomicsConsortium/CNP5-PLCZ1/assets/112560282/fd834a05-a055-447c-90be-c8585da85092)
 
