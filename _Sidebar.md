@@ -18,9 +18,11 @@
 
 [[Assay Information]]
 
-[[Aldol Assay Results]]
-
 [[ASMS Results]]
+
+[[DEL Results]]
+
+[[Other Results]]
 
 [[Protein Crystallisation]]
 
