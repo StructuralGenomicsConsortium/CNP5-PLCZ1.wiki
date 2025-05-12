@@ -1,17 +1,19 @@
  Affinity Selection Mass Spectrometry (AS-MS) is used by the SGC to rapidly screen thousands of commercially available small molecules against many different proteins. Read more about the SGC's plan to accelerate early drug discovery with open protein-small molecule binding data [here](https://www.thesgc.org/open_data).
 
-Results: [PLCz1 ASMS results](https://github.com/user-attachments/files/18199201/20241204_ASMS_Plcz1.pptx) and [PLCg1 ASMS results](https://github.com/user-attachments/files/18200933/20241204_ASMS_Plcg1.pptx)
+Results: [PLCz1 ASMS results](https://github.com/user-attachments/files/18199201/20241204_ASMS_Plcz1.pptx)
 
-These hits have been ordered and will be tested in SPR and Aldol assays. We are interested in analogues of confirmed hits, so plan to purchase commercially available structures, as in [this powerpoint](https://github.com/user-attachments/files/18200939/Hit.expansion.pptx).
+These hit compounds, along with commercially available analogues, were screened in a range of assays.
 
-So far, 18 of the ordered compounds have been delivered and tested in the Aldol 518 assay. They were tested at three different concentrations and the results and structures are shown below. Nuvisan's known inhibitor was used as a control. 
-
-**Assay buffer**: 50 mM HEPES-KOH, 70 mM KCl, 1.0 mM CaCl2, 0.5 mM TCEP, 2.5% DMSO [pH 7.0].  
-**Assay concentrations**: 20 µL containing 100 µM of Aldol 518, 500 µM of Aldol 355, 250 nM PLCz1 + 1/10/50 µM compound
-
-![image](https://github.com/user-attachments/assets/5754560c-0ebe-4d02-8964-e473e547a046)
-<img width="1322" alt="image" src="https://github.com/user-attachments/assets/bff22066-8f40-4ab4-bcb3-2d7409c07e2c" />
-
-
-
-Compound 11a shows promise as an inhibitor of PLCz1. We will test all of the compounds in other assays to confirm the results.
+<img width="668" alt="image" src="https://github.com/user-attachments/assets/f1e60eca-1189-45d2-9cf8-942a9aa7a631" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/48a8cdf3-278e-4574-975a-b7de96674afd" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/747064eb-35c0-4e65-9a72-7c2cc6e7da66" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/9cc20845-2f47-49ad-afbb-90ac3cd8101b" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/a90bcb4b-c3c5-4cd8-a1db-c5bd36707fb7" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/90a676ac-73e5-4f32-ba87-483d83684649" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/73336378-d098-40a6-a43a-b5cbe23b79bb" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/ae85a8bb-84be-444c-bfcd-35eae0b9af2a" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/c91f83ae-ccf4-41c2-b2d1-93d62caba06f" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/d5ddb192-d532-4f85-90d4-978361fa6b42" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/953e260a-74e5-4657-b401-f7faf2e1f71b" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/d00d17a5-6ff0-484d-862c-32d19a9b313b" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/f963a49b-f2a0-4f30-bbce-19eeea93dc42" />
