@@ -1,8 +1,9 @@
  Affinity Selection Mass Spectrometry (AS-MS) is used by the SGC to rapidly screen thousands of commercially available small molecules against many different proteins. Read more about the SGC's plan to accelerate early drug discovery with open protein-small molecule binding data [here](https://www.thesgc.org/open_data).
 
-Results: [PLCz1 ASMS results](https://github.com/user-attachments/files/18199201/20241204_ASMS_Plcz1.pptx)
+ASMS Results: [PLCz1 ASMS results](https://github.com/user-attachments/files/18199201/20241204_ASMS_Plcz1.pptx)
 
-These hit compounds, along with commercially available analogues, were screened in a range of assays.
+These hit compounds, along with commercially available analogues, were screened in a range of assays. Here are the results as an [excel file](https://github.com/user-attachments/files/20489470/Results.xlsx) and a summary is shown below.
+
 
 <img width="668" alt="image" src="https://github.com/user-attachments/assets/f1e60eca-1189-45d2-9cf8-942a9aa7a631" />
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/48a8cdf3-278e-4574-975a-b7de96674afd" />
