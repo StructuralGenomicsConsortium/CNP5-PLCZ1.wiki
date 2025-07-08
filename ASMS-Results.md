@@ -2,6 +2,7 @@
 
 ASMS Results: [PLCz1 ASMS results](https://github.com/user-attachments/files/18199201/20241204_ASMS_Plcz1.pptx) and [raw data for all PLCs screened](https://github.com/user-attachments/files/20705671/ASMS.all.PLC.results.xlsx)
 
+The screen includes an active chicken PLCZ1, and the human protein was an inactive mutant version with a single amino acid mutated in the active site.
 
 These hit compounds, along with commercially available analogues, were screened in a range of assays. Here are the results as an [excel file](https://github.com/user-attachments/files/20489470/Results.xlsx) and a summary is shown below.
 
