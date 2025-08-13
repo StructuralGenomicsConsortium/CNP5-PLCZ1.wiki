@@ -20,5 +20,8 @@ These hit compounds, along with commercially available analogues, were screened 
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/953e260a-74e5-4657-b401-f7faf2e1f71b" />
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/d00d17a5-6ff0-484d-862c-32d19a9b313b" />
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/f963a49b-f2a0-4f30-bbce-19eeea93dc42" />
-<img width="2000" alt="image" src="https://github.com/user-attachments/assets/9ba68a8c-6581-46cc-a61d-0e41d76c6c25" />
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/eef20744-28b6-476a-adfe-11606362ac76" />
+
+These compounds were screened at three different concentrations in the Aldol assay:
+<img width="2000" alt="image" src="https://github.com/user-attachments/assets/cdce8dbb-0c27-4800-87cc-a5c64ba1535d" />
 
