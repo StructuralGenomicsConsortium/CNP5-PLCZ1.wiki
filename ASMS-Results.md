@@ -25,4 +25,3 @@ These hit compounds, along with commercially available analogues, were screened 
 
 These compounds were screened at three different concentrations in the Aldol assay:
 <img width="2000" alt="image" src="https://github.com/user-attachments/assets/cdce8dbb-0c27-4800-87cc-a5c64ba1535d" />
-
